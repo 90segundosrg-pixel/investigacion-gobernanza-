@@ -18,3 +18,20 @@ PAT-CTP-014-A03-E05,PAT-CTP-014-A03,Aplazamiento de eleccion directiva,Procedimi
 PAT-CTP-014-A03-E06,PAT-CTP-014-A03,Propuesta de justificar ausencias,Procedimiento,No aplica,p5 L741-746,Propuesta procedimental
 PAT-CTP-014-A03-E07,PAT-CTP-014-A03,Organizacion de comisiones y propuesta de lectura y cronograma,Procedimiento,No aplica,p5 L747-756,Implementacion no verificada
 PAT-CTP-014-A03-E08,PAT-CTP-014-A03,Compromiso de emitir concepto y nueva reunion,Procedimiento,No aplica,p6 L790-793,Emision y reunion pendientes de cotejo
+"PAT-CTP-014-A04-E01","PAT-CTP-014-A04","Presentación informe seguimiento","Procedimiento","No aplica","p3 L911-916","PDM"
+"PAT-CTP-014-A04-E02","PAT-CTP-014-A04","Avance 89% reportado","Agregado","No aplica","p3 L911-914","PDM; dato institucional no verificado"
+"PAT-CTP-014-A04-E03","PAT-CTP-014-A04","Observación diferencias entre informes","Procedimiento","No aplica","p3 L914-916","PDM; sin detalle ni respuesta identificada"
+"PAT-CTP-014-A04-E04","PAT-CTP-014-A04","Socialización ajustes y cronograma","Procedimiento","No aplica","p3-4 L917-965","PDM"
+"PAT-CTP-014-A04-E05","PAT-CTP-014-A04","Socialización capítulo regalías","Procedimiento","No aplica","p6 L1052-1067","PDM"
+"PAT-CTP-014-A04-E06","PAT-CTP-014-A04","Compromisos socialización y concepto","Procedimiento","No aplica","p7 L1083-1098","PDM"
+"PAT-CTP-014-A05-E01","PAT-CTP-014-A05","Ausencia de quórum","Procedimiento","No aplica","p2 L1183-1193","PDM"
+"PAT-CTP-014-A05-E02","PAT-CTP-014-A05","Preocupación por inasistencia y reprogramación","Procedimiento","No aplica","p2-3 L1194-1216","PDM"
+"PAT-CTP-014-A05-E03","PAT-CTP-014-A05","Solicitud de documento anticipado","Procedimiento","No aplica","p3 L1216-1228","PDM"
+"PAT-CTP-014-A05-E04","PAT-CTP-014-A05","Dificultades de conectividad manifestadas","Procedimiento","No aplica","p3 L1220-1228","PDM; condición de participación"
+"PAT-CTP-014-A05-E05","PAT-CTP-014-A05","Compromiso remisión y nueva convocatoria","Procedimiento","No aplica","p3-4 L1229-1258","PDM"
+"PAT-CTP-014-A06-E01","PAT-CTP-014-A06","Continuidad de sesión y asistencia declarada","Procedimiento","No aplica","p2 L1343-1358","PDM"
+"PAT-CTP-014-A06-E02","PAT-CTP-014-A06","Socialización ajustes y justificaciones","Procedimiento","No aplica","p3 L1374-1392","PDM"
+"PAT-CTP-014-A06-E03","PAT-CTP-014-A06","Preguntas sobre socialización y aprobación","Procedimiento","No aplica","p3 L1393-1401","PDM"
+"PAT-CTP-014-A06-E04","PAT-CTP-014-A06","Recomendación Zoom y solicitud grabación","Procedimiento","No aplica","p3 L1395-1399","PDM"
+"PAT-CTP-014-A06-E05","PAT-CTP-014-A06","Explicación trámite concepto y Concejo","Procedimiento","No aplica","p3 L1400-1401","PDM"
+"PAT-CTP-014-A06-E06","PAT-CTP-014-A06","Compromiso reiterado remisión y concepto","Procedimiento","No aplica","p3-4 L1402-1427","PDM"
