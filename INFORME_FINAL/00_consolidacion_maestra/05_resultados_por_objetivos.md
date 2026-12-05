@@ -66,6 +66,10 @@ Aplicar el Instrumento 1 de Fase 4 a cada actuación pertinente, no a cada archi
 
 El cribado estructural de seis carpetas identificó 178 archivos y 169 contenidos distintos por SHA (9 redundancias adicionales). El acta de marzo de 2021 registra dificultades de representación y solicitud de grabación por consejeros. En 2022 se identificó una secuencia entre la recomendación de estandarización de julio, la Circular 041 de agosto y la agenda de septiembre, sin vínculo causal acreditado. El oficio de febrero de 2023 declara entrega de informes del segundo semestre de 2022. Dos actas de abril de 2024 corresponden al Consejo Municipal de Participación Ciudadana, no al CTP; un informe IMRD corresponde al PDM 2024–2027. Véanse [inventario](09_inventario_CTP_cucuta.csv) y [matriz inicial](10_matriz_OE2_CTP_cucuta.md). Resultados parciales, sujetos a cotejo.
 
+### Contraste inicial del concepto CTP de 28 de julio de 2022
+
+Se incorporó la [matriz de recomendaciones y contraste](11_contraste_concepto_CTP_cucuta_2022.md), con 46 agrupaciones temáticas provisionales (4 generales, 19 educación, 8 transporte, 6 microempresarios, 9 ecológico). La Circular 041 y los informes de Educación, TIC, Tránsito y Banco del Progreso permiten identificar coincidencias temáticas, no trazabilidad documentada. La fecha de reporte no prueba posterioridad de ejecución. Pendiente desagregación exhaustiva, respuestas expresas y cotejo de actos. No modifica los 34 registros PDM.
+
 ## OE3
 Dimensiones preliminares: naturaleza consultiva, trazabilidad, acceso a información y respuestas institucionales. Las 16 entrevistas y 2 grupos focales previstos no tienen ejecución acreditada en el material recuperado; no atribuir testimonios, consensos ni resultados de codificación.
 ## OE4
