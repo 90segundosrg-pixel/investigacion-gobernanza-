@@ -1,13 +1,15 @@
 # OE3 — Factores jurídicos, institucionales y sociales
 
-Inicio: 5 diciembre 2026. La persona usuaria informa que dispone de algunos testimonios o entrevistas; cantidad, perfiles, municipios y consentimiento aún no comprobados. Ningún testimonio procesado en este lote.
+Estado: cierre operativo con corpus disponible, 5 diciembre 2026. Adecuación metodológica pendiente de validación académica. Seis registros recibidos, dos incluidos, cuatro excluidos; ambos útiles de Cúcuta. 18 segmentos, 19 códigos, 17 factores integrados. No se acredita cumplimiento íntegro del diseño testimonial.
 
-Objetivo: identificar factores que favorecen u obstaculizan la incidencia efectiva de los mecanismos participativos en las decisiones de política pública. Base: [documento maestro](../INFORME_FINAL/DOCUMENTO_MAESTRO_INVESTIGACION.md), [OE2 cerrado](../INFORME_FINAL/00_consolidacion_maestra/31_resultados_definitivos_OE2.md), [Anexo D parcial](../INFORME_FINAL/anexos/Anexo_D_matriz_estandares_juridicos_OE1.md).
+## Productos vigentes
+- [Capítulo académico OE3](07_resultados/resultados_definitivos_OE3.md)
+- [Justificación de delimitación](00_metodologia/justificacion_delimitacion_testimonial.md)
+- [Registro depurado](01_instrumentos/registro_testimonios.csv)
+- [Libro de códigos consolidado](04_libro_codigos/codigos_preliminares.csv)
+- [Segmentos](05_matrices_analisis/matriz_segmentos.csv)
+- [Factores integrados](05_matrices_analisis/factores_preliminares.csv)
+- [Triangulación](06_triangulacion/matriz_triangulacion.csv)
+- [Control de cierre](08_control_calidad/cierre_corpus.md)
 
-Ruta: [metodología](00_metodologia/protocolo_OE3.md), [inventario](01_instrumentos/registro_testimonios.csv), [libro de códigos](04_libro_codigos/codigos_preliminares.csv), [factores](05_matrices_analisis/factores_preliminares.csv), [codificación](05_matrices_analisis/matriz_segmentos.csv), [triangulación](06_triangulacion/matriz_triangulacion.csv).
-
-No subir audios, consentimientos firmados, nombres, contactos ni transcripciones identificables a GitHub. Conservar originales en almacenamiento privado autorizado; solo derivados anonimizados tras comprobar consentimiento y riesgo de reidentificación. Carpetas de resultados y testimonios anonimizados se crearán cuando haya material apto. No reabrir OE2.
-
-## Delimitación del componente testimonial
-
-Por decisión comunicada el 5 de diciembre de 2026, se cierra la recolección con el material disponible. Véase [Justificación académica de la delimitación testimonial](00_metodologia/justificacion_delimitacion_testimonial.md). Adecuación pendiente de validación académica; procesamiento testimonial definitivo pendiente.
+El [protocolo inicial](00_metodologia/protocolo_OE3.md) y [registro de inicio](08_control_calidad/registro_inicio.md) son antecedentes históricos. No subir originales ni datos identificables. No reabrir OE2. Siguiente etapa OE4.
