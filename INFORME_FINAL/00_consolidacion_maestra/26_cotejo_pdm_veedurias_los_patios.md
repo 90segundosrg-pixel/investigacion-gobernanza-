@@ -23,3 +23,7 @@ De 63 registros principales, 14 tienen coincidencia temática B verificada con l
 - Los Patios un territorio que minimiza los riesgos, pp. 177–179: PAT-VEE-029.
 
 Balance actualizado: 31 correspondencias temáticas (14 previamente vinculadas a indicadores/productos y 17 a nivel programático), 32 sin cotejo específico concluido. La correspondencia programática no acredita una meta concreta ni ejecución de obras. No se declara cierre definitivo. Se mantienen las limitaciones del oficio de Personería.
+
+## Cierre operativo y nota de limitación documental
+
+Por decisión expresa de delimitación de la investigación, se cierra el cotejo con el corpus revisado: 63 registros, 31 correspondencias temáticas (14 con indicadores o productos y 17 programáticas), 32 registros SC y ninguna incidencia acreditada. Para los registros SC no se dispone de información específica verificada suficiente para establecer correspondencia con metas o programas del PDM. Esta limitación incluye la extracción no exhaustiva de las tablas del PDM escaneado; no equivale a inexistencia de información en el documento ni a ausencia de correspondencia. El Oficio 1035 de la Personería no aporta informes de actuación que permitan acreditar funcionamiento efectivo o incidencia. Se conservan los códigos SC para distinguir el cotejo no concluido de una ausencia de correspondencia demostrada. Este cierre operativo sustituye las indicaciones anteriores de continuar el cotejo, sin declarar verificación exhaustiva ni inferir inactividad de las veedurías.
