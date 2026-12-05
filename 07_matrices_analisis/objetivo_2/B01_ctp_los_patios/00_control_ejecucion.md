@@ -1,0 +1,4 @@
+# Control B01
+Auditoría y clasificación preliminar realizadas. Inventario: 12 actas, 59 páginas PDF (incluye anexos). Piloto A01 realizado; restantes 11 actas pendientes. No fusionar con los 18 registros previos de Los Patios sin contraste. Las categorías de disponibilidad documental son metadatos, no sustituyen las categorías de Fase 4. 
+
+La documentación analizada corresponde a la información suministrada a la investigación. No se identificaron actas de 2023 en el corpus recibido; ello no demuestra que el CTP no haya sesionado. Nota técnica: la conversión OCR puede contener imprecisiones; contrastar con el soporte original cuando corresponda. Asistencia, sectores, firmas y quórum se registran según la información suministrada; los datos ausentes se marcan como no identificados, sin inferir inexistencia.
