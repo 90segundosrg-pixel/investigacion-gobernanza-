@@ -3,6 +3,65 @@
 El diseño jurídico diferencia CTP consultivos, cabildos deliberativos con deberes específicos de respuesta y veedurías de vigilancia y control social. La garantía formal de participación no demuestra incorporación de recomendaciones. Contrastar obligaciones jurídicas con estándares analíticos sin confundirlos. Pendiente ampliar Ley 850/2003 y verificar referencias.
 ## OE2
 Cúcuta presenta agregados de encuentros, asistentes, mesas y soluciones, además de atribuciones institucionales sobre cambios estratégicos. Los Patios permite identificar demandas sectoriales y correspondencias temáticas con programas. Estas diferencias de documentación no prueban diferencias de efectividad. El contraste de salud amplía la observación hacia gestión reportada sin acreditar causalidad. Hallazgo integrador: distinguir observabilidad documental e incidencia efectiva demostrada. Pendiente incorporar actas, conceptos, actos administrativos, informes y control social de ambos municipios.
+
+### OE2 — Cúcuta: funcionamiento documental del CTP y veedurías (avance preliminar)
+
+La revisión inicial del acervo documental identifica actas, conceptos, actos administrativos, informes de gestión y documentos de seguimiento al PDM. Se distinguen existencia formal, funcionamiento documentado e incidencia documentada; un informe presentado al CTP no acredita por sí solo deliberación ni incidencia.
+
+#### Inventario preliminar de archivos
+
+| Conjunto | Archivos |
+|---|---:|
+| Informes 2020 | 25 |
+| Informes y anexos 2021 | 26 |
+| Informes y anexos 2022 | 66 |
+| Informes 2023 | 29 |
+| Actas 2024 | 6 |
+| Informes 2024 | 26 |
+| Actos administrativos | 13 |
+| Consolidado de veedurías | 1 |
+
+Conteo estructural preliminar de carpetas seleccionadas, sin README; sujeto a cotejo, deduplicación y pertinencia. No equivale a actuaciones únicas. Los documentos de 2025 quedan fuera del período; los de 2024 se incorporan al seguimiento del PDM 2020–2023 únicamente cuando exista conexión identificable, conforme a la delimitación de Fase 4.
+
+#### Consejo Territorial de Planeación
+
+| Fuente | Evidencia | Relación con decisión final |
+|---|---|---|
+| Acta 001/2021, 19 de marzo | Reunión virtual, presentación de avances del POT y planes de acción 2020 y 2021; pertinencia específica al PDM por verificar | Sin cotejo |
+| Concepto del 28 de julio de 2022 | Seguimiento al avance del PDM al 31/12/2021; recomendaciones de estandarización de informes, presupuestos, metas y consideración de observaciones de consejeros | Sin cotejo |
+| Concepto del 29 de agosto de 2022 | Concepto favorable sobre modificación de dos indicadores de salud, recomendaciones adicionales y constancia de voto negativo | Sin cotejo |
+| Cronograma de sustentaciones de abril de 2023 | Programación de sesiones sectoriales y espacios para conceptos del CTP; no acredita realización por sí solo | No aplica a la programación |
+
+Los conceptos de 2022 evidencian actuaciones de análisis, seguimiento y pronunciamiento del CTP. El concepto de agosto registra deliberación y posiciones diferenciadas. La aceptación, modificación o rechazo de recomendaciones requiere cotejo con respuestas institucionales, actos posteriores y decisiones finales. No se atribuye causalidad.
+
+Fuentes primarias:
+- [Acta 001/2021](../../04_ctp_cucuta/04_ctp_cucuta/04_informes_2021/Acta%20reuni%C3%B3n%20CTP-Marzo%2019-2021%20-%20V2.md)
+- [Concepto de seguimiento, julio 2022](../../04_ctp_cucuta/04_ctp_cucuta/05_informes_2022/CTP%20Concepto%20Avance%20PDM%20-%20Julio%2028-2022.md)
+- [Concepto indicadores de salud, agosto 2022](../../04_ctp_cucuta/04_ctp_cucuta/05_informes_2022/Concepto%20CTP%20-%20Ajuste%20indicadores%20salud-Firmado.md)
+- [Cronograma de sustentaciones 2023](../../04_ctp_cucuta/04_ctp_cucuta/06_informes_2023/FECHAS%20DE%20%20SUSTENTACI%C3%93N%20ANTE%20CTP%20C%C3%9ACUTA%20URGENTE.md)
+
+#### Veedurías ciudadanas
+
+El consolidado contiene 62 filas de datos, distribuidas según el año de la fecha de registro consignada:
+
+| Año | Filas |
+|---|---:|
+| 2020 | 0 |
+| 2021 | 4 |
+| 2022 | 11 |
+| 2023 | 19 |
+| 2024 | 28 |
+| Total | 62 |
+
+Fuente: [Registro consolidado 2020–2024, versión consultada](https://github.com/90segundosrg-pixel/investigacion-gobernanza-/blob/4c609412acc067299f0fc9e3ec80358f721bdd5c/06_veedurias_cucuta/01_registros/VEEDURIAS%20REGISTRADAS%202020-2024.md).
+
+Se observa una inconsistencia entre el identificador ACTA 029-2014 y la fecha consignada de diciembre de 2024; se clasifica provisionalmente por fecha, sin alterar el original. Existen posibles repeticiones, por lo que 62 filas no equivalen a 62 organizaciones únicas. Cero filas en 2020 no acredita ausencia de veedurías activas. El registro permite caracterizar constitución formal, objetos declarados y ámbitos de vigilancia, pero no acredita actividad efectiva ni incidencia.
+
+#### Continuidad metodológica
+
+Aplicar el Instrumento 1 de Fase 4 a cada actuación pertinente, no a cada archivo: identificación, asistencia y representación cuando corresponda, trazabilidad y observaciones. Mantener separadas las variables tipo de dato y relación con decisión final. Depurar duplicados, verificar fechas y cotejar recomendaciones con respuestas y actos posteriores. Conservar los originales y generar fichas ligeras sin imágenes base64 ni datos personales innecesarios. Este avance no constituye cierre del OE2 ni modifica los 34 registros derivados de los planes ya reportados.
+
+
 ## OE3
 Dimensiones preliminares: naturaleza consultiva, trazabilidad, acceso a información y respuestas institucionales. Las 16 entrevistas y 2 grupos focales previstos no tienen ejecución acreditada en el material recuperado; no atribuir testimonios, consensos ni resultados de codificación.
 ## OE4
