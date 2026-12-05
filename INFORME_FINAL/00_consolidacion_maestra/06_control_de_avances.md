@@ -20,3 +20,8 @@ Siguiente bloque: recuperar matrices y capítulo preliminar de Los Patios en ram
 - Inventario de 178 archivos, 169 SHA distintos; [CSV](09_inventario_CTP_cucuta.csv).
 - [Matriz inicial](10_matriz_OE2_CTP_cucuta.md): cribado, fichas preliminares y exclusiones justificadas.
 - Pendiente lectura integral, desagregación exacta del Instrumento 1, actos administrativos, contraste de recomendaciones y decisión de salud. No se declara cierre.
+
+### Contraste inicial del concepto CTP de 28 de julio de 2022
+
+Se incorporó la [matriz de recomendaciones y contraste](11_contraste_concepto_CTP_cucuta_2022.md), con 46 agrupaciones temáticas provisionales (4 generales, 19 educación, 8 transporte, 6 microempresarios, 9 ecológico). La Circular 041 y los informes de Educación, TIC, Tránsito y Banco del Progreso permiten identificar coincidencias temáticas, no trazabilidad documentada. La fecha de reporte no prueba posterioridad de ejecución. Pendiente desagregación exhaustiva, respuestas expresas y cotejo de actos. No modifica los 34 registros PDM.
+
