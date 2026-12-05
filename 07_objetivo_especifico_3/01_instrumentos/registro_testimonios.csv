@@ -1,1 +1,7 @@
-id,tipo_fuente,municipio,perfil_general,fecha_recoleccion,periodo_referido,mecanismo,consentimiento_verificado,anonimizacion,localizador_privado,estado,observaciones
+"id","instrumento","fila_datos","municipio","consentimiento","estado","motivo"
+"T-001","extenso","1","Cúcuta","sí","excluido","Letras sueltas sin contenido pertinente"
+"T-002","extenso","2","Cúcuta","sí","excluido","Respuestas inconexas y selección sin justificación"
+"T-003","breve","1","Cúcuta","sí","excluido","Letras sueltas y opción genérica"
+"T-004","breve","2","Cúcuta","sí","excluido","Valoración negativa aislada; no aporta factores"
+"T-005","breve","3","Cúcuta","sí","incluido","Factores explícitos"
+"T-006","breve","4","Cúcuta","sí","incluido","Factores breves y ambiguos"
