@@ -1,0 +1,21 @@
+figura,categoria,frecuencia,denominador,porcentaje
+01_corpus,Entrevistas,2,6,33.33
+01_corpus,Grupo focal,4,6,66.67
+02_entrevistas,Procedimental,1,2,50.00
+02_entrevistas,Influencia decisoria,1,2,50.00
+03_grupo_focal,Positiva u oportunidad,2,4,50.00
+03_grupo_focal,Negativa,1,4,25.00
+03_grupo_focal,No interpretable,1,4,25.00
+04_categorias,Institucional,5,18,27.78
+04_categorias,Gobernanza,5,18,27.78
+04_categorias,Social,4,18,22.22
+04_categorias,Jurídica,2,18,11.11
+04_categorias,Incidencia,2,18,11.11
+05_orientacion,Facilitador,5,18,27.78
+05_orientacion,Obstáculo,6,18,33.33
+05_orientacion,Valoración positiva,2,18,11.11
+05_orientacion,Indeterminado,5,18,27.78
+06_triangulacion,Convergencia temática,1,17,5.88
+06_triangulacion,Complementariedad,5,17,29.41
+06_triangulacion,No corroborado,1,17,5.88
+06_triangulacion,Sin contraste específico,10,17,58.82
