@@ -6,3 +6,5 @@ Actualización 2021: A04–A08 analizadas; 8/12 actas procesadas; 4 pendientes. 
 Actualización 2022: A09–A10 analizadas; 10/12 actas, 48/59 páginas; pendientes A11–A12 verificar alcance. 46 registros principales (45 procedimiento, 1 agregado), 9 referencias contextuales, dos compartidas con eventos principales. No sumar como eventos independientes. Clasificación provisional.
 Cierre actas 2024: 12/12 unidades, 59/59 páginas; 8 unidades con registros principales, 4 exclusivamente contextuales. Matriz principal 46 sin cambios; contextual 28 referencias (2 compartidas). No equivale a cierre integral B01: triangulación y validación pendientes. Ver 09_control_calidad_actas.md.
 
+
+B01.2 preliminar: ver 10–13; matrices de actas intactas. Pendiente cotejo visual e individual A03–A10.
