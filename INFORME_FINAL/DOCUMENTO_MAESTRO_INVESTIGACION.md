@@ -463,7 +463,11 @@ La fundamentación conceptual retoma los referentes del documento maestro §4: g
 
 El modelo propuesto articula cinco componentes: entradas normativas y diagnósticas; acceso e inclusión; deliberación y control social; tratamiento institucional; seguimiento y retroalimentación. La trazabilidad es transversal. La hipótesis de intervención es que mejores condiciones de acceso, coordinación y registro permiten hacer más observable el tratamiento de aportes, sin garantizar su aceptación. Cada mecanismo conserva su autoridad y autonomía. La retroalimentación permite ajustar procedimientos a partir de evidencia y no de cuotas de aprobación de propuestas.
 
+**Figura OE4-1. Modelo de gobernanza participativa verificable**
+
 ![Modelo propuesto](../08_objetivo_especifico_4/02_resultados/figuras/modelo.svg)
+
+*Fuente: elaboración propia a partir de los resultados consolidados de OE1–OE3. Modelo conceptual propuesto.*
 
 ### 9.3. Líneas estratégicas y recomendaciones
 
@@ -532,7 +536,11 @@ Se utiliza una matriz multicriterio de cuatro dimensiones con igual peso: pertin
 | R07 | 2 | 1 | 2 | 2 | 7 | Exploratoria |
 | R08 | 3 | 3 | 2 | 3 | 11 | Alta |
 
+**Figura OE4-2. Priorización multicriterio de las recomendaciones**
+
 ![Priorización](../08_objetivo_especifico_4/02_resultados/figuras/priorizacion.svg)
+
+*Fuente: elaboración propia a partir de los resultados consolidados de OE1–OE3. Valoración analítica, no validación externa.*
 
 La Constitución y Ley 152 orientan la planeación participativa; no se transforma el concepto CTP en decisión vinculante ni se crea deber general de respuesta individual. Leyes 1712 y 1755 orientan publicidad y petición bajo su régimen aplicable. Cabildos: Ley 1757 arts. 22–30 según contraste 29; revisar incertidumbres antes de adopción. Veedurías: la Ley 850 quedó fuera del corpus OE1; se exige revisión específica previa a protocolos, sin imponer reportes como condición de autonomía. No se certifica vigencia normativa ni competencia orgánica actual. Los costos bajos suponen adaptación de instrumentos existentes; medios requieren dedicación, coordinación o soporte tecnológico, sujetos a diagnóstico. No se comprometen recursos públicos.
 
@@ -546,7 +554,11 @@ La Constitución y Ley 152 orientan la planeación participativa; no se transfor
 
 La diferenciación se basa en OE2, no en extrapolar testimonios de Cúcuta a Los Patios. Meses 0–3: validar competencias, inventario y líneas base. Meses 3–6: pilotar registros y expedientes. Meses 3–9: formación y coordinación. Meses 6–12: ajustar y poner en marcha tablero; continuar publicación trimestral. Se recomienda aprovechar instancias existentes y concertar con actores autónomos.
 
+**Figura OE4-3. Hoja de ruta de implementación territorial**
+
 ![Hoja de ruta](../08_objetivo_especifico_4/02_resultados/figuras/hoja_ruta.svg)
+
+*Fuente: elaboración propia a partir de los resultados consolidados de OE1–OE3. Horizontes relativos a la eventual adopción.*
 
 ### 9.6. Indicadores y evaluación
 
@@ -576,7 +588,21 @@ Además de productos, evaluar resultados mediante proporción de aportes con dec
 | Falta de recursos | Piloto acotado y estimación de costos previa |
 | Incentivos a maquillar indicadores | Denominadores fijos, evidencia y revisión de casos pendientes |
 
-### 9.8. Conclusiones del OE4
+### 9.8. Productos consolidados y soportes
+
+| Producto | Acceso |
+|---|---|
+| Matriz de ocho recomendaciones | [Consultar CSV](../08_objetivo_especifico_4/01_matrices/matriz_recomendaciones_definitiva.csv) |
+| Matriz de priorización y viabilidad | [Consultar CSV](../08_objetivo_especifico_4/01_matrices/matriz_priorizacion.csv) |
+| Fichas de ocho indicadores | [Consultar CSV](../08_objetivo_especifico_4/01_matrices/fichas_indicadores.csv) |
+
+**Lista de figuras del OE4 (numeración provisional):**
+
+- Figura OE4-1. [Modelo de gobernanza participativa verificable](../08_objetivo_especifico_4/02_resultados/figuras/modelo.svg)
+- Figura OE4-2. [Priorización multicriterio de las recomendaciones](../08_objetivo_especifico_4/02_resultados/figuras/priorizacion.svg)
+- Figura OE4-3. [Hoja de ruta de implementación territorial](../08_objetivo_especifico_4/02_resultados/figuras/hoja_ruta.svg)
+
+### 9.9. Conclusiones del OE4
 
 Las ocho recomendaciones cubren los 17 factores del OE3 como trazabilidad de diseño, no como prueba de efectividad. El modelo integra acceso, deliberación, tratamiento y seguimiento con responsabilidades diferenciadas. La prioridad de la trazabilidad se fundamenta en la convergencia temática y los vacíos documentales; las medidas de coordinación y recursos requieren diagnóstico adicional. El producto académico queda formulado y sistematizado; su adopción requiere validación jurídica, institucional, presupuestal y concertación. No se reabren OE1–OE3.
 
@@ -585,13 +611,13 @@ Fuentes internas: documento maestro §§4,6–8; contraste 29 OE2; matriz de fac
 
 ## 10. Discusión integradora
 
-La evidencia permite distinguir tres niveles: existencia formal, funcionamiento observable e incidencia demostrada. El OE1 caracteriza autoridad y obligaciones; el OE2 observa procedimientos y formalización con cobertura desigual. Los resultados no autorizan jerarquizar municipios ni establecer causalidad. El OE3 y OE4 requieren tratamiento explícito de la ausencia de evidencia testimonial y triangulación pendiente. La pregunta general recibe una respuesta parcial, centrada en condiciones documentales y jurídicas, no una explicación causal completa.
+La evidencia permite distinguir tres niveles: existencia formal, funcionamiento observable e incidencia demostrada. El OE1 caracteriza autoridad y obligaciones; el OE2 observa procedimientos y formalización con cobertura desigual. Los resultados no autorizan jerarquizar municipios ni establecer causalidad. El OE3 integra evidencia normativa y documental con aportes testimoniales exploratorios; el seguimiento y la trazabilidad constituyen un eje de convergencia temática. El OE4 traduce los factores identificados en ocho recomendaciones y un modelo de gobernanza participativa verificable. La respuesta a la pregunta general identifica condiciones jurídicas, institucionales y sociales relevantes, sin establecer una explicación causal completa. La propuesta diferencia acceso, deliberación, tratamiento institucional y seguimiento, preservando la autonomía y autoridad de cada mecanismo.
 
 ## 11. Limitaciones y decisiones de cierre
 
 - OE1: ocho elementos pendientes, búsqueda jurisprudencial no exhaustiva, exclusiones Ley 850 y mayor parte Ley 1757, incertidumbres sobre cabildos y naturaleza del concepto CTP.
 - OE2: cobertura desigual, OCR y discordancias, acto definitivo salud no localizado, actas PAT 2023 y expedientes cabildos insuficientes, actividad de veedurías no acreditada. Las 31 B PAT son heredadas, no revalidadas; extracción PDM no exhaustiva. No reabrir componentes cerrados.
-- OE3/OE4: ejecución testimonial y triangulación no acreditadas.
+- OE3: corpus testimonial reducido y asimétrico, con alcance exploratorio; la triangulación no acredita causalidad ni corroboración de un mismo evento. OE4: priorización, metas y horizontes propuestos, pendientes de validación jurídica, institucional y presupuestal.
 - Diseño: discrepancia implementación/formulación, delimitación temporal pendiente de validación, aritmética de Fase 3 y numeración técnica por aclarar.
 - Auditoría: 321 archivos en instantánea, 32 consolidaciones clasificadas por extractos, 19 grupos SHA idénticos (46 archivos, 27 copias adicionales). 54 enlaces examinados en seis documentos, 51 rutas presentes y tres referencias externas/históricas sin verificar. No lectura exhaustiva ni control integral de referencias. Los productos posteriores no están todos en catálogo congelado.
 - Este documento integra fuentes textuales y resultados derivados; no revalida imágenes ni expedientes primarios. No se declara informe final aprobado.
@@ -601,7 +627,7 @@ La evidencia permite distinguir tres niveles: existencia formal, funcionamiento 
 1. El marco jurídico establece funciones diferenciadas de consulta, deliberación y vigilancia. Su diseño no equivale a incidencia efectiva.
 2. Los CTP muestran funcionamiento procedimental observable en ambos municipios; las veedurías, formalización reportada; los cabildos no resultan evaluables con el corpus.
 3. Los 34 registros PDM y contrastes posteriores no acreditan una cadena causal completa. La ausencia documental no demuestra inexistencia de actividad ni incumplimiento.
-4. El OE2 queda cerrado operativamente con límites. El OE1 requiere control jurídico final; OE3 y OE4 permanecen pendientes en sus dimensiones no acreditadas.
+4. El OE2 queda cerrado operativamente con límites. El OE1 requiere control jurídico final; el OE3 presenta cierre operativo con delimitación metodológica y el OE4 cierre propositivo con ocho recomendaciones, seis líneas estratégicas y un modelo de gobernanza participativa verificable, pendiente de validación para su eventual adopción.
 5. La consolidación permite continuar sin repetir la recuperación documental, preservando originales y versiones.
 
 ## 13. Referencias y fuentes
@@ -630,4 +656,4 @@ Productos de auditoría (se integran por función y referencia, no duplicando to
 - [11_indice_maestro_anexos.md](../90_auditoria_control_documental/11_indice_maestro_anexos.md)
 - [12_protocolo_continuidad_IA.md](../90_auditoria_control_documental/12_protocolo_continuidad_IA.md)
 
-Prioridad: OE1 control de ocho elementos y referencias; OE3 confirmar evidencia y acordar tratamiento con tutor; OE4 matriz de recomendaciones y triangulación disponible; integración editorial con resultados antes de limitaciones y conclusiones. No reabrir OE2 ni mover originales. Documento maestro de trabajo, sujeto a validación académica.
+Prioridad: OE1 control de ocho elementos y referencias; OE3 confirmar evidencia y acordar tratamiento con tutor; OE4 formulado e integrado con matrices, indicadores y tres figuras; validación de adopción pendiente; integración editorial con resultados antes de limitaciones y conclusiones. No reabrir OE2 ni mover originales. Documento maestro de trabajo, sujeto a validación académica.
