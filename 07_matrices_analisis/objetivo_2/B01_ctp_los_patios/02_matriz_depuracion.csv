@@ -1,0 +1,17 @@
+codigo,documento,tratamiento_preliminar
+PAT-CTP-001,Consolidado decretos,complementario
+PAT-CTP-002,Decreto 039 RAS,contrastar 003
+PAT-CTP-003,Decreto 039 2024,verificar alcance
+PAT-CTP-004,Decreto 044 RAS,contrastar 005
+PAT-CTP-005,Decreto 044 2024,verificar alcance
+PAT-CTP-006,Decreto 043,verificar contenido
+PAT-CTP-007,README,metadato
+PAT-CTP-008,Volante matricula,excluir y revisar privacidad
+PAT-CTP-009,Volante estampillas,excluir y revisar privacidad
+PAT-CTP-010,Concepto PDM 2024-2027,contextual separado
+PAT-CTP-011,Consejeros 2020-2024,representatividad y privacidad
+PAT-CTP-012,Informe gestion 2020-2023,contraste prioritario
+PAT-CTP-013,Reglamento CTP,funcionamiento
+PAT-CTP-014,Actas 2020-2024,prioritario
+PAT-CTP-015,README actas,metadato
+PAT-CTP-016,Analisis comision PDM 2024-2027,contextual separado
