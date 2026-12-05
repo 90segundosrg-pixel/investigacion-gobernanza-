@@ -8,7 +8,7 @@ El OE3 busca identificar los factores jurídicos, institucionales y sociales que
 
 El anteproyecto §§7.4–7.7 prevé dieciséis entrevistas semiestructuradas, cuatro perfiles y dos grupos focales, codificación mixta en Atlas.ti y triangulación de cuatro técnicas. La ejecución disponible difiere del diseño. Ante dificultades de contacto y respuesta comunicadas por la persona usuaria, se cierra la recolección con el material existente. Se adopta un análisis cualitativo de predominio normativo-documental y complemento testimonial exploratorio, pendiente de validación de la dirección académica. Véase [justificación](../00_metodologia/justificacion_delimitacion_testimonial.md).
 
-Se revisaron los dos formularios originales y se aplicaron criterios de pertinencia y suficiencia semántica, con independencia del signo favorable o desfavorable de la respuesta. Se codificaron manualmente, con asistencia de IA, unidades de significado mediante categorías deductivas y emergentes. No se acredita uso de Atlas.ti, grabación, transcripción de entrevistas orales ni deliberación grupal. La matriz de triangulación distingue convergencia temática, complementariedad y ausencia de corroboración. No se reabrió el OE2 ni se efectuó nueva verificación jurídica.
+Se revisaron los dos formularios originales y se aplicaron criterios de pertinencia y suficiencia semántica, con independencia del signo favorable o desfavorable de la respuesta. Se codificaron manualmente, con asistencia de IA, unidades de significado mediante categorías deductivas y emergentes. Se confirma la aplicación conjunta de la guía de grupo focal; no se acredita uso de Atlas.ti, grabación ni transcripción de intervenciones. La matriz de triangulación distingue convergencia temática, complementariedad y ausencia de corroboración. No se reabrió el OE2 ni se efectuó nueva verificación jurídica.
 
 ## 3. Caracterización del corpus
 
@@ -23,6 +23,56 @@ Se revisaron los dos formularios originales y se aplicaron criterios de pertinen
 Los seis registros contienen aceptación afirmativa de participación y uso académico. Cuatro se excluyen por insuficiencia semántica: tres presentan respuestas inconexas o letras sueltas y el restante una valoración negativa aislada sin explicación de factores. No se presume que sean pruebas. Los dos registros incluidos, T-005 y T-006, declaran Cúcuta; los perfiles declarados son planeación municipal y académico/experto, sin verificación independiente de los criterios de selección. Se omite la vinculación pública de perfil y código para minimizar identificación. No se dispone de testimonios utilizables de Los Patios. Los registros escritos no equivalen a entrevistas semiestructuradas completas. El 33,3 % de aprovechamiento corresponde a registros recibidos, no a tasa de respuesta ni representatividad.
 
 Se codificaron 18 segmentos con 19 categorías disponibles (nueve deductivas y diez emergentes). No todos los códigos tienen ocurrencias testimoniales. La unidad es el segmento, no el participante ni un evento verificado. Los originales contienen identificadores y permanecen fuera del repositorio. Véanse [registro](../01_instrumentos/registro_testimonios.csv), [segmentos](../05_matrices_analisis/matriz_segmentos.csv) y [control](../08_control_calidad/cierre_corpus.md).
+
+### Análisis diferenciado por instrumento (revisión metodológica)
+
+La guía de entrevista semiestructurada recibió dos registros y la guía de grupo focal cuatro. La identificación de los instrumentos se confirmó mediante capturas de Google Forms; la realización conjunta del grupo focal fue confirmada por el usuario. Las respuestas escritas constituyen el registro analizado; no se dispone de transcripción de interacciones. Los seis registros expresan consentimiento académico y declaran Cúcuta.
+
+### Entrevistas semiestructuradas: caracterización y resultados
+
+El instrumento de 24 campos explora conocimiento normativo, experiencia 2020–2024, funcionamiento, incorporación de propuestas, respuesta institucional, facilitadores, obstáculos y alternativas. Se aplicó lectura por pregunta, distinguiendo respuestas categóricas interpretables de narrativas insuficientes. Los dos registros seleccionan opciones opuestas en la pregunta de valoración de incidencia (columna 15, base cero).
+
+| Categoría | Respuesta seleccionada | Registros |
+|---|---|---:|
+| Participación procedimental | Es principalmente un requisito procedimental | 1 |
+| Influencia decisoria | Influye realmente en las decisiones | 1 |
+
+La oposición expresa dos valoraciones registradas, no una distribución representativa ni dos experiencias acreditadas. El primer registro carece de justificación interpretable y el segundo tampoco desarrolla hechos. La calidad general de ambos registros impide atribuirles credibilidad testimonial plena; se conservan las selecciones como datos descriptivos de baja confianza, sin integrarlas como factores confirmados. El contraste ilustra la distinción conceptual entre formalización e incidencia que orienta OE1 y OE2.
+
+### Grupo focal: caracterización y resultados
+
+La guía de 14 campos recoge valoración del funcionamiento, familiaridad, facilitadores, obstáculos, distancia norma-práctica, cambios y retos. Cuatro registros de la sesión conjunta fueron recibidos; dos aportan narrativas suficientes para codificación de factores. Se recupera además la valoración negativa y la ausencia declarada de familiaridad del segundo registro, sin atribuirle una explicación causal. El primer registro no aporta valoración interpretable. La caracterización por pregunta distingue información válida de insuficiencia semántica.
+
+| Valoración del funcionamiento (columna 6) | Registros |
+|---|---:|
+| Positiva o de oportunidad | 2 |
+| Negativa | 1 |
+| No interpretable | 1 |
+
+Las valoraciones muestran heterogeneidad: la participación puede entenderse como oportunidad o funcionamiento favorable y coexistir con insatisfacción. La familiaridad declarada es alta en un registro, afirmativa inespecífica en otro, nula en uno y no interpretable en el restante. No se infiere consenso grupal.
+
+### Categorización temática del grupo focal
+
+Se agrupan los 18 segmentos previamente codificados de los dos registros narrativos en cinco macrocategorías mutuamente excluyentes para el recuento descriptivo.
+
+| Macrocategoría | Segmentos | Frecuencia |
+|---|---|---:|
+| Jurídica: norma y apropiación | U10 U16 | 2 |
+| Institucional: apoyo, coordinación, voluntad, recursos | U04 U05 U06 U07 U08 | 5 |
+| Social: organización, persistencia, diálogo, claridad | U02 U03 U14 U15 | 4 |
+| Incidencia: seguimiento y aspiración de impacto | U09 U11 | 2 |
+| Gobernanza: valoración, información y alcance | U01 U12 U13 U17 U18 | 5 |
+| Total | | 18 |
+
+La dimensión jurídica expresa la distancia percibida entre garantía formal y materialización, junto con la necesidad de apropiación normativa. La institucional revela la doble función de la articulación: su presencia facilita y su insuficiencia obstaculiza, según un mismo registro. El acompañamiento, voluntad y presupuesto amplían la interpretación hacia la capacidad de respuesta. La dimensión social relaciona organización y persistencia con la formulación de demandas; claridad y diálogo sugieren condiciones comunicativas para su tratamiento. La incidencia aparece vinculada al seguimiento de compromisos, mientras la aspiración de impacto expresa una expectativa general. La gobernanza incorpora valoraciones favorables y el reto compartido de ampliar el alcance comunitario e informar a la población. Las frecuencias cuentan segmentos, no participantes ni importancia causal.
+
+### Integración entre instrumentos y triangulación
+
+Las selecciones opuestas de la entrevista ilustran la tensión entre procedimiento e influencia, mientras el grupo focal aporta condiciones explicativas percibidas. El contraste con OE1 permite interpretar el alcance consultivo y la exigibilidad diferenciada; OE2 documenta condiciones operativas y vacíos de trazabilidad. El seguimiento constituye la convergencia temática principal, sin corroboración de un mismo evento. La organización, articulación y alcance comunitario complementan la lectura documental. No se modifica la matriz de 17 factores: las selecciones recuperadas se incorporan como valoraciones descriptivas, no como nuevos factores.
+
+### Alcance metodológico
+
+La sesión conjunta se reconoce por confirmación del usuario, corrigiendo la afirmación anterior de ausencia de grupo focal. No se acredita número de sesiones adicional, interacción específica ni consenso. Los registros de entrevista presentan baja suficiencia narrativa; no se presume autenticidad ni se descartan como pruebas sin confirmación. La adecuación metodológica sigue pendiente de validación académica. Los originales permanecen privados. No se reabre OE2.
 
 ## 4. Factores jurídicos
 
@@ -116,7 +166,7 @@ La principal contribución del OE3 es diferenciar tres planos: posibilidad jurí
 
 ## 11. Limitaciones y alcance de las conclusiones
 
-Las dificultades de acceso y respuesta comunicadas durante el trabajo de campo restringieron la ejecución prevista. No existe bitácora de intentos ni denominador de invitados; no se calcula tasa de respuesta. La reducción del componente testimonial introduce riesgo de autoselección, cobertura de perfiles insuficiente y asimetría territorial. No se acredita elegibilidad completa, saturación, grupos focales ni contraste deliberativo. Las respuestas útiles son breves y no individualizan fechas de hechos, mecanismos o decisiones; no se presume que describan exclusivamente 2020–2024. Su valor es contextual y exploratorio. No se acredita codificación independiente por segundo evaluador. Se registra la errata Ley 512/1994 del formulario extenso, sin corregir retrospectivamente respuestas.
+Las dificultades de acceso y respuesta comunicadas durante el trabajo de campo restringieron la ejecución prevista. No existe bitácora de intentos ni denominador de invitados; no se calcula tasa de respuesta. La reducción del componente testimonial introduce riesgo de autoselección, cobertura de perfiles insuficiente y asimetría territorial. No se acredita elegibilidad completa, saturación ni registro de contraste deliberativo. Las respuestas útiles son breves y no individualizan fechas de hechos, mecanismos o decisiones; no se presume que describan exclusivamente 2020–2024. Su valor es contextual y exploratorio. No se acredita codificación independiente por segundo evaluador. Se registra la errata Ley 512/1994 del formulario extenso, sin corregir retrospectivamente respuestas.
 
 El predominio documental no sustituye las perspectivas ausentes. El OE1 mantiene verificaciones pendientes y el Anexo D parcial; el OE2 conserva límites de cobertura, trazabilidad y heterogeneidad. No se amplía el alcance temporal ni se reabre OE2. La adecuación metodológica requiere validación académica; el cierre operativo no equivale a aprobación del trabajo de grado.
 
