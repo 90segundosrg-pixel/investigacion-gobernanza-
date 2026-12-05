@@ -1,0 +1,47 @@
+registro,unidad,actuacion,tipo_dato,relacion_decision_final,ubicacion,observaciones
+PAT-CTP-014-A01-E01,PAT-CTP-014-A01,Verificacion de quorum y continuacion informal,Procedimiento,No aplica,p2 L97-110,Sin aporte sustantivo al PDM identificado; codificacion piloto
+PAT-CTP-014-A01-E02,PAT-CTP-014-A01,Inicio proceso de renovacion y exposicion de funciones,Procedimiento,No aplica,p2 L114-118; p3 L136-147,Sin aporte sustantivo al PDM identificado; codificacion piloto
+PAT-CTP-014-A01-E03,PAT-CTP-014-A01,Discusion de permanencia e inclusion de sectores y ternas,Procedimiento,No aplica,p3 L149-169; p4 L185-195,Sin aporte sustantivo al PDM identificado; codificacion piloto
+PAT-CTP-014-A01-E04,PAT-CTP-014-A01,Anuncio de convocatoria y ajuste de acto administrativo,Procedimiento,No aplica,p4 L197-203,Sin aporte sustantivo al PDM identificado; codificacion piloto
+PAT-CTP-014-A01-E05,PAT-CTP-014-A01,Compromiso de nueva reunion 7 febrero,Procedimiento,No aplica,p4 L205-211,Sin aporte sustantivo al PDM identificado; codificacion piloto
+PAT-CTP-014-A02-E01,PAT-CTP-014-A02,Continuacion de A01 y aprobacion de agenda y acta anterior,Procedimiento,No aplica,p2-3 L350-360;382-397,Nueva reunion documentada
+PAT-CTP-014-A02-E02,PAT-CTP-014-A02,Renuncia y cambio de denominacion sector mujer,Procedimiento,No aplica,p3 L404-413,Acuerdo interno
+PAT-CTP-014-A02-E03,PAT-CTP-014-A02,Convocatoria por terminacion de periodo,Procedimiento,No aplica,p3-4 L414-439,Dos sectores
+PAT-CTP-014-A02-E04,PAT-CTP-014-A02,Convocatoria por inasistencia reportada,Procedimiento,No aplica,p4 L442-448,Dos sectores
+PAT-CTP-014-A02-E05,PAT-CTP-014-A02,Consenso de inclusion de cuatro sectores,Procedimiento,No aplica,p4 L449-458,Acuerdo no equivale a designacion
+PAT-CTP-014-A02-E06,PAT-CTP-014-A02,Compromiso de actos administrativos,Procedimiento,No aplica,p5 L476-490,Expedicion pendiente de cotejo
+PAT-CTP-014-A03-E01,PAT-CTP-014-A03,Quorum y aprobaciones internas,Procedimiento,No aplica,p2-3 L585-592;618-620,Tipo de quorum no identificado
+PAT-CTP-014-A03-E02,PAT-CTP-014-A03,Bienvenida a nuevos integrantes y socializacion de actos,Procedimiento,No aplica,p2-3 L597-628,Contrastar actos originales
+PAT-CTP-014-A03-E03,PAT-CTP-014-A03,Capacitacion sobre concepto y seguimiento PDM,Procedimiento,No aplica,p3-4 L630-641;697-702,Actividad formativa
+PAT-CTP-014-A03-E04,PAT-CTP-014-A03,Envio declarado del preliminar PDM y solicitud de copias fisicas,Procedimiento,No aplica,p5 L723-733; p6 L785-789,Entrega fisica no verificada
+PAT-CTP-014-A03-E05,PAT-CTP-014-A03,Aplazamiento de eleccion directiva,Procedimiento,No aplica,p5 L737-740,Acuerdo interno
+PAT-CTP-014-A03-E06,PAT-CTP-014-A03,Propuesta de justificar ausencias,Procedimiento,No aplica,p5 L741-746,Propuesta procedimental
+PAT-CTP-014-A03-E07,PAT-CTP-014-A03,Organizacion de comisiones y propuesta de lectura y cronograma,Procedimiento,No aplica,p5 L747-756,Implementacion no verificada
+PAT-CTP-014-A03-E08,PAT-CTP-014-A03,Compromiso de emitir concepto y nueva reunion,Procedimiento,No aplica,p6 L790-793,Emision y reunion pendientes de cotejo
+"PAT-CTP-014-A04-E01","PAT-CTP-014-A04","Presentación informe seguimiento","Procedimiento","No aplica","p3 L911-916","PDM"
+"PAT-CTP-014-A04-E02","PAT-CTP-014-A04","Avance 89% reportado","Agregado","No aplica","p3 L911-914","PDM; dato institucional no verificado"
+"PAT-CTP-014-A04-E03","PAT-CTP-014-A04","Observación diferencias entre informes","Procedimiento","No aplica","p3 L914-916","PDM; sin detalle ni respuesta identificada"
+"PAT-CTP-014-A04-E04","PAT-CTP-014-A04","Socialización ajustes y cronograma","Procedimiento","No aplica","p3-4 L917-965","PDM"
+"PAT-CTP-014-A04-E05","PAT-CTP-014-A04","Socialización capítulo regalías","Procedimiento","No aplica","p6 L1052-1067","PDM"
+"PAT-CTP-014-A04-E06","PAT-CTP-014-A04","Compromisos socialización y concepto","Procedimiento","No aplica","p7 L1083-1098","PDM"
+"PAT-CTP-014-A05-E01","PAT-CTP-014-A05","Ausencia de quórum","Procedimiento","No aplica","p2 L1183-1193","PDM"
+"PAT-CTP-014-A05-E02","PAT-CTP-014-A05","Preocupación por inasistencia y reprogramación","Procedimiento","No aplica","p2-3 L1194-1216","PDM"
+"PAT-CTP-014-A05-E03","PAT-CTP-014-A05","Solicitud de documento anticipado","Procedimiento","No aplica","p3 L1216-1228","PDM"
+"PAT-CTP-014-A05-E04","PAT-CTP-014-A05","Dificultades de conectividad manifestadas","Procedimiento","No aplica","p3 L1220-1228","PDM; condición de participación"
+"PAT-CTP-014-A05-E05","PAT-CTP-014-A05","Compromiso remisión y nueva convocatoria","Procedimiento","No aplica","p3-4 L1229-1258","PDM"
+"PAT-CTP-014-A06-E01","PAT-CTP-014-A06","Continuidad de sesión y asistencia declarada","Procedimiento","No aplica","p2 L1343-1358","PDM"
+"PAT-CTP-014-A06-E02","PAT-CTP-014-A06","Socialización ajustes y justificaciones","Procedimiento","No aplica","p3 L1374-1392","PDM"
+"PAT-CTP-014-A06-E03","PAT-CTP-014-A06","Preguntas sobre socialización y aprobación","Procedimiento","No aplica","p3 L1393-1401","PDM"
+"PAT-CTP-014-A06-E04","PAT-CTP-014-A06","Recomendación Zoom y solicitud grabación","Procedimiento","No aplica","p3 L1395-1399","PDM"
+"PAT-CTP-014-A06-E05","PAT-CTP-014-A06","Explicación trámite concepto y Concejo","Procedimiento","No aplica","p3 L1400-1401","PDM"
+"PAT-CTP-014-A06-E06","PAT-CTP-014-A06","Compromiso reiterado remisión y concepto","Procedimiento","No aplica","p3-4 L1402-1427","PDM"
+"PAT-CTP-014-A09-E01","PAT-CTP-014-A09","Ausencia de quórum y no formalización","Procedimiento","No aplica","p2 L1831-1837","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A09-E02","PAT-CTP-014-A09","Solicitud de socialización para informar al sector víctimas","Procedimiento","No aplica","p3 L1864-1869","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A09-E03","PAT-CTP-014-A09","Solicitud de canal adicional WhatsApp","Procedimiento","No aplica","p3 L1869-1873","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A09-E04","PAT-CTP-014-A09","Solicitud de continuar socialización sin decisiones","Procedimiento","No aplica","p3 L1874-1876","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A09-E05","PAT-CTP-014-A09","Propuesta de horario más tardío por ocupaciones laborales","Procedimiento","No aplica","p3 L1877-1880","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A09-E06","PAT-CTP-014-A09","Presentación de avances PDM 2021 y 2022","Procedimiento","No aplica","p2-3 L1842-1845;1889-1891","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A09-E07","PAT-CTP-014-A09","Compromiso de remisión y nueva convocatoria","Procedimiento","No aplica","p4 L1906-1916","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A10-E01","PAT-CTP-014-A10","Segunda convocatoria sin quórum y preocupación institucional","Procedimiento","No aplica","p2 L2024-2031","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A10-E02","PAT-CTP-014-A10","Presentación de seguimiento prevista sin realización registrada","Procedimiento","No aplica","p2-3 L2033-2063","PDM/funcionamiento; codificación piloto; ver ficha"
+"PAT-CTP-014-A10-E03","PAT-CTP-014-A10","Compromiso de remisión por correo","Procedimiento","No aplica","p3 L2064-2072","PDM/funcionamiento; codificación piloto; ver ficha"

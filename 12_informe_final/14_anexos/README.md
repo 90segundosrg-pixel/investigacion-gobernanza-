@@ -1,0 +1,2 @@
+# Anexos
+Pendiente de integración y validación académica. No constituye contenido definitivo.
