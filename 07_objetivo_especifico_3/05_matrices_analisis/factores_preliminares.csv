@@ -1,10 +1,18 @@
-id,codigo,insumo,fuente,alcance,estado_testimonial
-F01,J01,Naturaleza consultiva CTP,Documento maestro 6 y contraste 29,Diseño juridico no efecto causal,Pendiente
-F02,J02,Obligaciones diferenciadas de respuesta,Documento maestro 6 y Anexo D parcial,No certifica incumplimiento,Pendiente
-F03,I01,Quorum y convocatorias PAT,Capitulo 31 seccion 4.1,Condicion documentada segun cierre,Pendiente
-F04,I02,Acceso y oportunidad de informacion,Capitulo 31 seccion 4,Insumo documental,Pendiente
-F05,I03,Trazabilidad limitada,Capitulo 31 secciones 3 a 8,Ausencia documental no ausencia de incidencia,Pendiente
-F06,I04,Estandarizacion de reportes CUC,Capitulo 31 seccion 4.2,Condicion procedimental,Pendiente
-F07,S01,Representacion sectorial,Capitulo 31 seccion 4,Insumo documental,Pendiente
-F08,S02,Conectividad y horarios PAT,Capitulo 31 seccion 4.1,Insumo documental,Pendiente
-F09,S03,Capacidades ciudadanas,Propuesta analitica OE3,Sin evidencia especifica en este lote,Pendiente
+"id","codigo","factor","base","direccion","referencia","segmentos","limite"
+"F01","J01","Naturaleza consultiva","diseño","ambivalente","OE1 Anexo D E-18/R-06; OE2 §7","Sin mención directa","No atribuye causalidad"
+"F02","J02","Exigibilidad diferenciada","diseño","ambivalente","OE1 Anexo D R-06/R-12/R-14; OE2 §7","U10 indirecto","No acredita incumplimiento"
+"F03","I01","Quórum","documental","obstáculo","OE2 §4.1 PAT dos convocatorias 2022","Sin mención","Dificultad observada"
+"F04","I02","Información oportuna","documental","obstáculo","OE2 §4.1 PAT solicitudes","U17 indirecto","No equivale a negativa ilegal"
+"F05","I03","Seguimiento y trazabilidad","documental/testimonial","obstáculo","OE2 §§3–6","U09","Convergencia temática no corroboración del mismo evento"
+"F06","I04","Estandarización administrativa","documental","facilitador potencial","OE2 §4.2 Circular 041 CUC","Sin mención directa","Instrucción no ejecución"
+"F07","S01","Representación sectorial","documental","mixto","OE2 §§4.1–4.2","Sin mención directa","Ampliación PAT y dificultades CUC"
+"F08","S02","Conectividad horarios y alcance","documental/testimonial","obstáculo potencial","OE2 §4.1 PAT","U12 U18 retos","Distintos municipios y fenómenos"
+"F09","S03","Organización comunitaria","testimonial","facilitador","Sin contraste específico OE2","U02","Percepción"
+"F10","S04","Persistencia","testimonial","facilitador","Sin contraste específico OE2","U03","Percepción"
+"F11","I05","Acompañamiento","testimonial","facilitador","OE2 §5.2 remisión a Alcaldía PAT","U04","Remisión no prueba acompañamiento"
+"F12","I06","Articulación","testimonial","mixto","Sin contraste específico OE2","U05 U08","Mismo informante identifica ambas direcciones"
+"F13","I07","Voluntad institucional","testimonial","obstáculo","Sin contraste específico OE2","U06","No inferir intención"
+"F14","I08","Presupuesto","testimonial","obstáculo","Sin contraste específico OE2","U07","No verificado financieramente"
+"F15","I09","Diálogo","testimonial","obstáculo","OE2 §4 actividad consultiva","U15","Actividad no prueba calidad de diálogo"
+"F16","J03","Apropiación normativa","testimonial","obstáculo","OE1 marco jurídico","U16 U17","Conocimiento percibido no defecto normativo"
+"F17","S05","Calidad de propuesta","testimonial","facilitador potencial","Sin contraste específico OE2","U14","Respuesta ambigua sin ejemplo"
