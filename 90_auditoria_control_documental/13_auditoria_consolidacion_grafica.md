@@ -1,0 +1,3 @@
+# Auditoría de consolidación gráfica y académica
+
+21 figuras reconstruidas a partir del inventario FA01–FA15, conversaciones recuperables, capítulo 31 y matrices agregadas OE3/OE4. No se recuperaron originales editables de todas las conversaciones. Se excluyen cronologías de recolección, capturas F1–F5 y figuras de decretos o salud sin cotejo suficiente. Se preservan SVG originales. Cifras OE2 cotejadas contra capítulo consolidado, no filas primarias; OE3 contra CSV agregado y OE4 contra matriz de priorización. Se actualiza estado testimonial en metodología. Pendientes: revisión visual renderizada, referencias APA, ocho verificaciones OE1, anexos históricos locales, privacidad, coherencia de matrices individuales OE3 y validación académica. No se reabren objetivos.
