@@ -10,3 +10,5 @@
 | OE3 | Instrumentos diseñados según Fase 4 | Verificar ejecución real, consentimiento y análisis |
 | OE4 | Pendiente | Triangulación y recomendaciones |
 [Capítulo B01 preliminar](08_resultados/OE2_funcionamiento_mecanismos/CTP_los_patios.md). No hay porcentaje global fiable. Validación director pendiente. Actualizar este control tras cada etapa.
+
+B01.2: análisis preliminar integrado; 6 archivos administrativos auditados y listado auxiliar; 7 registros separados. Pendiente lectura visual 003/005/006, cotejo individual A03–A10 y actos 034/040. Continuar cierre B01.2 antes de validación; reglamento B01.3.
