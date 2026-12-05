@@ -8,3 +8,6 @@ Cierre actas 2024: 12/12 unidades, 59/59 páginas; 8 unidades con registros prin
 
 
 B01.2 preliminar: ver 10–13; matrices de actas intactas. Pendiente cotejo visual e individual A03–A10.
+
+
+Actualización 2026-12-05: contraste textual individual A03–A10 realizado y registrado en matriz 12; no equivale a validación de vigencia ni quórum. B01.2 permanece abierto por cotejo visual, actos 034/040, reglamento y contraste PAT/OE1.

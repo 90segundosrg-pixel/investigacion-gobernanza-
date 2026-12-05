@@ -12,3 +12,6 @@
 [Capítulo B01 preliminar](08_resultados/OE2_funcionamiento_mecanismos/CTP_los_patios.md). No hay porcentaje global fiable. Validación director pendiente. Actualizar este control tras cada etapa.
 
 B01.2: análisis preliminar integrado; 6 archivos administrativos auditados y listado auxiliar; 7 registros separados. Pendiente lectura visual 003/005/006, cotejo individual A03–A10 y actos 034/040. Continuar cierre B01.2 antes de validación; reglamento B01.3.
+
+
+Actualización 2026-12-05: contraste textual individual A03–A10 realizado y registrado en matriz 12; no equivale a validación de vigencia ni quórum. B01.2 permanece abierto por cotejo visual, actos 034/040, reglamento y contraste PAT/OE1.

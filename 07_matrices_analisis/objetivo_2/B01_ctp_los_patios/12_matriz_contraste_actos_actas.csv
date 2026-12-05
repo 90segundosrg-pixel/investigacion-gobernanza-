@@ -1,6 +1,13 @@
 unidad,fuente_acta,fuente_administrativa,hallazgo,estado
 A01,L197-211,PAT-CTP-001 L151-201,Compromiso de ajuste y antecedente 034,Convergencia indirecta
 A02,L449-490,PAT-CTP-001 L151-201,Cuatro sectores acordados aparecen en listado retrospectivo,Convergencia indirecta
-A03-A10,Ver fichas individuales,PAT-CTP-011 L7-49,No validar asistencia ni quorum con listado auxiliar,Contraste individual pendiente
+A03,L523-552 y L585-628 y L643-694,PAT-CTP-011,Posesion declarada y convergencia sectorial parcial; discapacidad frente a juventudes en relato,Discrepancia OCR o registro; no validar designacion
+A04,L875-882,PAT-CTP-011,Llamado y agenda aprobada sin cifra ni tipo de quorum,No cotejable con listado historico
+A05,L1183-1193,PAT-CTP-011,Tres consejeros de dos sectores coinciden con listado; no quorum,Convergencia nominal auxiliar sin validar vigencia
+A06,L1343-1358,PAT-CTP-011,Totalidad declarada sin cifra; agenda aprobada,No calcular denominador
+A07,L1457-1483 y L1508-1518,PAT-CTP-011,Tres consejeros de tres sectores coinciden; no quorum,Contexto PBOT
+A08,L1578-1593 y L1634-1641,PAT-CTP-011,Ocho consejeros de siete sectores coinciden con listado; quorum declarado,Contexto PBOT; no validar umbral
+A09,L1777-1785 y L1831-1837,PAT-CTP-011,Tres consejeros de tres sectores coinciden; no quorum,Convergencia auxiliar
+A10,L2024-2039,PAT-CTP-011,Cuatro consejeros nombrados coinciden con listado; no quorum,No validar vigencia ni umbral
 A11,L2126-2145,PAT-CTP-001 y 002 y referencia 043,Socializacion de tres decretos,Documentada en acta; contenido oficial parcial
 A12,L2347-2575,PAT-CTP-004 L41-83,Designacion no acredita permanencia ni resuelve vacancias,Contextual; cotejo reglamento pendiente
