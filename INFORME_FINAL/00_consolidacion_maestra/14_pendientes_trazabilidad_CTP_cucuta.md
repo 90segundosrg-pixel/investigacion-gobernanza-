@@ -12,3 +12,23 @@ Avance: 32 unidades preliminares (14 generales y 18 sectoriales); 3 coincidencia
 
 ### Ampliación sectorial — concepto CTP julio 2022
 Se registraron 165 unidades candidatas adicionales en 37 grupos, para 197 unidades preliminares acumuladas (32 anteriores + 165). Se cubren los 46 grupos originales; la atomización no es definitiva y mezcla solicitudes explícitas con acciones inferidas de observaciones. Se verificaron extractos de Educación, TIC, Tránsito, Banco del Progreso y Planeación. Se documentan coincidencias de gestión, no respuestas expresas ni incidencia causal. El anexo ecológico incorpora accesibilidad universal, ajustes razonables, socialización de obras y participación de personas con discapacidad y adultos mayores. Véase [ampliación sectorial](15_ampliacion_sectorial_CTP_cucuta_2022.md). Pendiente validar unidades, cotejar respuestas, actos y decisión de salud. No se declara cierre del OE2.
+
+
+## Sincronización OE2 — Planeación (2026-12-05)
+
+[Matriz consolidada 17](17_matriz_individual_consolidada_CTP_cucuta_2022.md) sincronizada con [contraste 18](18_contraste_planeacion_CTP_cucuta_2022.md), commit fuente 685b81d7855a7ff8deda155d2b0811a743a233ad; commit de sincronización de matriz de50efa918f4c2baf632c43817ed7da515c869fe. Se comprobó correspondencia de códigos, ruta y estados heredados de las 102 unidades. Universo: 197 unidades, 102 Planeación (12 CT candidato, 90 sin cambio), 95 restantes fuera de esta pasada. Estados heredados: CT 3, CP 1, SC 193; las 12 candidatas pertenecen a SC y no se recodifican. No hay nuevas incidencias acreditadas. No se modifican los 34 registros PDM ni Los Patios; caso salud agosto separado.
+
+| Ruta | Unidades | Estado de esta ronda |
+|---|---:|---|
+| Planeación | 102 | Primera pasada registrada; validación pendiente |
+| Tránsito y Transporte | 30 | Pendiente |
+| Educación | 23 | Pendiente |
+| TIC | 11 | Pendiente |
+| Banco del Progreso | 7 | Pendiente |
+| IMRD | 6 | Pendiente |
+| Sisbén | 4 | Pendiente |
+| Vivienda | 3 | Pendiente |
+| Infraestructura | 3 | Pendiente |
+| Otras rutas | 8 | Pendiente |
+
+Próximo bloque: validar las 12 candidatas contra concepto original e informe 2022; profundizar las 90 restantes, revisar Circular 041, respuestas radicadas, otros informes y anexos gráficos; comprobar temporalidad y competencias. Después continuar Tránsito y Transporte. Esta sincronización es administrativa y documental, no un nuevo cotejo probatorio. OE2 abierto.
