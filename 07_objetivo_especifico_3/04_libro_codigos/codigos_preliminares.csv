@@ -1,0 +1,10 @@
+codigo,dimension,categoria,definicion_operativa,inclusion,exclusion,estado
+J01,Juridica,Autoridad consultiva,Alcance de influencia formal,Relato sobre fuerza del concepto,Simple asistencia,Propuesto
+J02,Juridica,Exigibilidad,Deberes y posibilidades de exigir respuesta,Relato sobre obligaciones o recursos,Insatisfaccion sin referencia a deber,Propuesto
+I01,Institucional,Quorum,Condiciones para sesionar,Asistencia insuficiente o suficiente,Representatividad sin quorum,Propuesto
+I02,Institucional,Informacion,Oportunidad y acceso a documentos,Entrega o barrera de acceso,Opinion sin hecho referido,Propuesto
+I03,Institucional,Seguimiento,Trazabilidad de aportes y respuestas,Registro o seguimiento de propuesta,Inscripcion formal sola,Propuesto
+I04,Institucional,Capacidad operativa,Recursos y soporte organizativo,Disponibilidad de medios o personal,Capacidad ciudadana individual,Propuesto
+S01,Social,Representacion,Inclusividad y representatividad,Relato sobre sectores o voces,Quorum exclusivamente,Propuesto
+S02,Social,Accesibilidad,Barreras de participacion,Conectividad o disponibilidad temporal,Entrega institucional de documentos exclusivamente,Propuesto
+S03,Social,Capacidades ciudadanas,Conocimientos y organizacion para participar,Relato sobre formacion o liderazgo,Inferencia sin testimonio,Propuesto
