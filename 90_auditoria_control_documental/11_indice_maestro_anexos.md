@@ -22,3 +22,8 @@ Conservar letras originales del Informe Fase 4 (fuente local, tabla de contenido
 | L | Contraste normativo y comparativo | [29](../INFORME_FINAL/00_consolidacion_maestra/29_contraste_normativo_OE2.md), [30](../INFORME_FINAL/00_consolidacion_maestra/30_matriz_comparativa_definitiva_OE2.md) |
 
 El capítulo 31 pertenece a resultados, no a anexos. No incorporar entrevistas o grupos focales como ejecutados. No publicar identificadores personales. Las capturas F1–F5 se conservan como soporte, no como figuras analíticas. Los anexos nuevos son candidatos, no archivos finales diagramados.
+
+
+## Incorporación del Anexo D
+
+[Anexo D — matriz de estándares jurídicos OE1](../INFORME_FINAL/anexos/Anexo_D_matriz_estandares_juridicos_OE1.md) incorporado como reconstrucción parcial: 25 filas operativas (9 códigos recuperados y 16 reconstrucciones), ocho criterios propuestos. No equivale a la matriz histórica de 46 estándares. Pendiente validación académica.
