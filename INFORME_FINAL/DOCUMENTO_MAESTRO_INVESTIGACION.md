@@ -281,6 +281,50 @@ El OE3 se desarrolló con predominio normativo-documental y complemento testimon
 
 [Capítulo definitivo OE3](../07_objetivo_especifico_3/07_resultados/resultados_definitivos_OE3.md) y [productos de soporte](../07_objetivo_especifico_3/README.md). El capítulo prevalece sobre las descripciones históricas de OE3 pendiente que permanezcan en otras secciones. OE2 no reabierto.
 
+### 8.1. Estrategia metodológica de triangulación
+
+La integración del OE3 se realizó mediante triangulación de fuentes de predominio normativo-documental y complemento testimonial exploratorio. La unidad de integración fue el factor analítico, no el número de participantes ni la suma de registros heterogéneos. Se contrastaron las condiciones jurídicas delimitadas en OE1, las actuaciones y restricciones documentadas en OE2 y los segmentos codificados de las dos respuestas escritas aprovechables. Se distinguieron convergencia temática, complementariedad, ausencia de corroboración y falta de contraste específico. La coincidencia temática no se interpretó como corroboración independiente del mismo hecho ni como demostración causal. La comparación territorial se sustentó en documentación, dado que los testimonios disponibles corresponden únicamente a Cúcuta.
+
+### 8.2. Resultados de la triangulación
+
+**Tabla OE3-T. Integración de evidencia normativa, documental y testimonial**
+
+| Factor | Evidencia normativa o documental | Evidencia testimonial | Resultado interpretativo |
+|---|---|---|---|
+| F01 Naturaleza consultiva | Anexo D E-18/R-06; OE2 §7 | Sin mención directa | Condición jurídica; sin contraste específico |
+| F02 Exigibilidad diferenciada | Anexo D R-06/R-12/R-14; OE2 §7 | U10: distancia entre garantía y práctica | Complementariedad indirecta; no acredita infracción |
+| F03 Quórum | OE2 §4.1: dos convocatorias sin quórum en Los Patios, 2022 | Sin mención | Barrera operativa documentada |
+| F04 Información oportuna | OE2 §4.1: solicitudes en Los Patios | U17: información comunitaria | Complementariedad indirecta |
+| F05 Seguimiento y trazabilidad | OE2 §§3–6: cadenas de incidencia incompletas | U09: seguimiento insuficiente | Convergencia temática, no del mismo evento |
+| F06 Estandarización | OE2 §4.2: Circular 041 de Cúcuta | Sin mención | Facilitador potencial; instrucción no equivale a ejecución |
+| F07 Representación | OE2 §§4.1–4.2: ampliación sectorial y dificultades de representación | Sin mención | Condición documental mixta |
+| F08 Conectividad, horarios y alcance | OE2 §4.1: barreras en Los Patios | U12/U18: retos de alcance comunitario | Complementariedad entre contextos distintos |
+| F09 Organización comunitaria | Sin contraste específico | U02 | Facilitador percibido |
+| F10 Persistencia | Sin contraste específico | U03 | Facilitador percibido |
+| F11 Acompañamiento | OE2 §5.2: remisión a Alcaldía de Los Patios | U04 | No corroborado; remisión no acredita apoyo |
+| F12 Articulación | Sin contraste específico | U05/U08 | Percepción ambivalente del mismo informante |
+| F13 Voluntad institucional | Sin contraste específico | U06 | Obstáculo percibido; no atribuye intención |
+| F14 Presupuesto | Sin contraste específico | U07 | Obstáculo percibido; sin verificación financiera |
+| F15 Diálogo | OE2 §4: actividad consultiva | U15 | Complementariedad; actividad no acredita calidad del diálogo |
+| F16 Apropiación normativa | Marco jurídico OE1 | U16/U17 | Complementariedad normativa; U17 alude a información general |
+| F17 Calidad de propuesta | Sin contraste específico | U14 | Facilitador potencial; respuesta ambigua |
+
+Fuente: elaboración propia a partir de la [matriz de triangulación OE3](../07_objetivo_especifico_3/06_triangulacion/matriz_triangulacion.csv), el Anexo D parcial y el capítulo 31 del OE2. Los códigos U remiten a la matriz de segmentos. La numeración de tabla es provisional hasta la edición final.
+
+La distribución de las 17 filas de la matriz comprende una convergencia temática, cinco relaciones de complementariedad (incluidas las indirectas, normativa y entre contextos), una relación no corroborada y diez sin contraste específico. Esta distribución caracteriza el tipo de integración de evidencia, no la frecuencia poblacional de factores ni su fuerza causal.
+
+### 8.3. Interpretación integrada de los resultados
+
+El seguimiento y la trazabilidad constituyen el eje de mayor convergencia temática: la percepción de seguimiento insuficiente se relaciona con las limitaciones documentales para reconstruir la secuencia entre aporte ciudadano, tratamiento institucional, decisión y ejecución. No obstante, ambas fuentes no identifican un mismo compromiso, por lo que no puede afirmarse que el testimonio corrobore un incumplimiento específico. La naturaleza consultiva de los CTP y la exigibilidad diferenciada de los mecanismos permiten interpretar la distancia entre oportunidades formales de participación e incorporación verificable de propuestas, sin equiparar automáticamente la no incorporación con ilegalidad.
+
+En el plano institucional, las barreras de quórum, acceso oportuno a información y condiciones operativas se sustentan en los expedientes consolidados del OE2. Las percepciones sobre coordinación, acompañamiento, presupuesto y voluntad institucional amplían el horizonte interpretativo, pero no constituyen comprobaciones de desempeño financiero o administrativo. En el plano social, la organización comunitaria, persistencia, diálogo, apropiación normativa y alcance comunitario permiten identificar condiciones potencialmente relevantes para el ejercicio participativo. Su alcance testimonial es exploratorio.
+
+La comparación documental identifica en Cúcuta dificultades de representación y medidas de estandarización administrativa, y en Los Patios actuaciones de ampliación sectorial y restricciones de quórum, conectividad y horarios. La evidencia testimonial de Cúcuta no se extrapola a Los Patios. En ambos municipios persisten límites de trazabilidad; no se establece una jerarquía de desempeño ni una relación causal entre los factores y decisiones particulares.
+
+### 8.4. Balance metodológico del OE3
+
+La triangulación permite integrar los tres planos de análisis sin sustituir las fuentes ausentes: posibilidad jurídica de influencia, condiciones institucionales y sociales de participación, y suficiencia de evidencia para acreditar incidencia. La ausencia de corroboración no invalida las percepciones, pero delimita las afirmaciones que pueden formularse. La muestra reducida, la asimetría territorial, la falta de individualización temporal de los hechos relatados y la ausencia de grupos focales restringen la comparación testimonial. La adecuación metodológica queda pendiente de validación académica. Estos resultados constituyen insumos para OE4, no una certificación de cumplimiento jurídico ni una demostración de causalidad.
+
 ## 9. OE4: líneas preliminares de recomendaciones
 
 El documento 05 propone sistematización de aportes, conservación de registros, publicidad y trazabilidad. Se preservan como insumos, no recomendaciones finales trianguladas. Como organización editorial propuesta, se relacionan con hallazgos: registro de aportes con la falta de cadena decisoria; conservación con cobertura desigual; publicidad con dificultades de acceso; trazabilidad con ausencia de respuestas individualizadas. Su viabilidad, actor competente e indicadores deberán desarrollarse y validarse. No se presentan como medidas adoptadas.
