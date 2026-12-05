@@ -1,5 +1,30 @@
 # Documento maestro de investigación
 
+## Lista general de figuras
+
+- Figura 1. [Modelo analítico de incidencia](figuras/01.svg)
+- Figura 2. [Articulación metodológica de objetivos](figuras/02.svg)
+- Figura 3. [Cadena de trazabilidad](figuras/03.svg)
+- Figura 4. [Verificación jurídica histórica](figuras/04.svg)
+- Figura 5. [Autoridad participativa según diseño](figuras/05.svg)
+- Figura 6. [Registros PDM por municipio](figuras/06.svg)
+- Figura 7. [Relación de registros PDM con decisión](figuras/07.svg)
+- Figura 8. [Estados heredados del concepto CTP Cúcuta](figuras/08.svg)
+- Figura 9. [Veedurías por municipio y periodo](figuras/09.svg)
+- Figura 10. [Sectores de veedurías Cúcuta](figuras/10.svg)
+- Figura 11. [Correspondencia PDM de veedurías Los Patios](figuras/11.svg)
+- Figura 12. [Integración de evidencia](figuras/12.svg)
+- Figura 13. [Composición del corpus](figuras/13.svg)
+- Figura 14. [Valoración de incidencia — entrevistas](figuras/14.svg)
+- Figura 15. [Valoración — grupo focal](figuras/15.svg)
+- Figura 16. [Unidades de significado por macrocategoría](figuras/16.svg)
+- Figura 17. [Orientación de segmentos](figuras/17.svg)
+- Figura 18. [Relaciones de triangulación](figuras/18.svg)
+- Figura 19. [Modelo de gobernanza participativa verificable](figuras/19.svg)
+- Figura 20. [Priorización multicriterio](figuras/20.svg)
+- Figura 21. [Hoja de ruta territorial](figuras/21.svg)
+
+
 ## 1. Identidad, propósito y alcance
 
 **Título:** Gobernanza local y mecanismos de participación ciudadana en la formulación e implementación de políticas públicas en los municipios de Cúcuta y Los Patios, departamento de Norte de Santander (2020-2024): una mirada desde el derecho administrativo.
@@ -20,7 +45,7 @@ La propuesta plantea una tensión entre institucionalización formal de la parti
 |---|---|---|
 | OE1 | Describir el marco jurídico y normativo que regula los mecanismos de participación ciudadana en la gestión pública municipal en Colombia, identificando los estándares de incidencia establecidos en la Constitución, la Ley 134 de 1994 y la Ley 152 de 1994. | Ejecutado en dimensión normativa-jurisprudencial; verificaciones pendientes |
 | OE2 | Evaluar el funcionamiento efectivo de los CTP, las veedurías ciudadanas y los cabildos abiertos en Cúcuta y Los Patios durante 2020-2024, contrastando el diseño normativo con la práctica institucional. | Cierre operativo con límites |
-| OE3 | Identificar los factores jurídicos, institucionales y sociales que favorecen u obstaculizan la incidencia efectiva de los mecanismos participativos en las decisiones de política pública. | Cierre operativo con dos respuestas escritas; adecuación pendiente de validación |
+| OE3 | Identificar los factores jurídicos, institucionales y sociales que favorecen u obstaculizan la incidencia efectiva de los mecanismos participativos en las decisiones de política pública. | Cierre operativo: seis registros, análisis diferenciado; alcance exploratorio |
 | OE4 | Formular recomendaciones de política pública orientadas a fortalecer la gobernanza participativa en los municipios estudiados. | Formulado y cerrado operativamente; adopción pendiente de validación |
 
 ## 4. Marco teórico y conceptual
@@ -29,6 +54,14 @@ La propuesta §6 articula tres ejes. Gobernanza en red (Aguilar Villanueva, 2010
 
 La incidencia exige distinguir aporte ciudadano, tratamiento institucional, decisión y ejecución. La formalización de un mecanismo no acredita su funcionamiento; el funcionamiento no acredita automáticamente incidencia. La coincidencia temática, el vínculo declarado y la trazabilidad documentada tienen distinto valor probatorio. El derecho administrativo proporciona un referente para diferenciar obligaciones jurídicas de estándares analíticos.
 
+
+
+**Figura 1. Modelo analítico de incidencia**
+
+![Modelo analítico de incidencia](figuras/01.svg)
+
+*Fuente: elaboración propia con base en Marco conceptual §4; FA01.* Existencia formal, funcionamiento e incidencia son niveles distintos.
+
 ## 5. Metodología, instrumentos y evolución
 
 Enfoque cualitativo, descriptivo-explicativo, estudio de caso comparado. El diseño contrasta municipios próximos bajo marco jurídico común, con diferencias institucionales planteadas en la propuesta; no mide causalmente el efecto de la capacidad institucional. La unidad de análisis depende de la fuente.
@@ -36,11 +69,19 @@ Enfoque cualitativo, descriptivo-explicativo, estudio de caso comparado. El dise
 | Técnica | Diseño | Ejecución acreditada |
 |---|---|---|
 | 1. Análisis documental | Instrumento 1: identificación, asistencia/representación, trazabilidad y observaciones | PDM, actas, conceptos, informes y registros según cierres |
-| 2. Entrevistas | 16 previstas: cuatro funcionarios, cuatro consejeros, cuatro líderes, cuatro expertos; muestreo intencional | No acreditada |
-| 3. Grupos focales | Dos previstos, uno por municipio, 8–10 participantes | No acreditada |
+| 2. Entrevistas | 16 previstas: cuatro funcionarios, cuatro consejeros, cuatro líderes, cuatro expertos; muestreo intencional | Dos registros de entrevista; selección interpretable, narrativas insuficientes |
+| 3. Grupos focales | Dos previstos, uno por municipio, 8–10 participantes | Cuatro registros de guía en sesión conjunta según investigador; dos con contenido sustantivo |
 | 4. Análisis normativo | Exegético-sistemático; sujeto, conducta, plazo, evidencia y contraste | Reportado en Fases 3 y 4 |
 
 La propuesta prevé codificación mixta en Atlas.ti y triangulación de cuatro técnicas; no se afirma su ejecución integral. Consentimiento, confidencialidad y protección de datos deben mantenerse para cualquier trabajo testimonial. La numeración de técnicas se conserva según §7 de propuesta y anteproyecto; la discrepancia anotada en auditoría requiere identificar el pasaje exacto antes de corregir.
+
+
+
+**Figura 2. Articulación metodológica de objetivos**
+
+![Articulación metodológica de objetivos](figuras/02.svg)
+
+*Fuente: elaboración propia con base en Propuesta y maestro §§3–5.* Los objetivos se complementan sin sumar unidades heterogéneas.
 
 ### 5.1. Evolución de las fases
 
@@ -60,9 +101,25 @@ Horizonte original 2020–2024. Núcleo operativo PDM 2020–2023; formulación 
 
 El Instrumento 1 separa tipo de dato y relación con decisión. No sumar variables ni unidades heterogéneas. SC no equivale a ausencia de correspondencia; no recodificar CT, CP y B por analogía. Duplicados exactos se conservan como originales y se excluyen del conteo cuando proceda. No convertir programación en ejecución.
 
+
+
+**Figura 3. Cadena de trazabilidad**
+
+![Cadena de trazabilidad](figuras/03.svg)
+
+*Fuente: elaboración propia con base en FA02; capítulo 31 §2.* Cada eslabón requiere evidencia propia.
+
 ## 6. Resultados del OE1: marco jurídico y jurisprudencial
 
 Fuente principal: Informe Fase 4 §§4.1–4.8, tabla 4 y Anexo D; antecedente Fase 3 sección 7. Se reportan 46 estándares, ocho criterios transversales, 47 fichas y 140 elementos de verificación; 132 cotejados (94,3 %). Ocho quedan por individualizar. No se trata de 46 incumplimientos ni de un porcentaje de cumplimiento municipal.
+
+
+
+**Figura 4. Verificación jurídica histórica**
+
+![Verificación jurídica histórica](figuras/04.svg)
+
+*Fuente: elaboración propia con base en Fase 4 §4.1, según maestro §6.* El 94,3 % es cotejo histórico, no cumplimiento municipal.
 
 ### 6.1. Diseño normativo
 
@@ -97,6 +154,14 @@ Los radicados, ponentes y estándares vinculados se conservan en tabla 4 de Fase
 ### 6.3. Autoridad y contraste
 
 Fung: CTP nivel 3; cabildo nivel 3 reforzado; veeduría nivel 2 provisional; consulta popular nivel 5 solo como contraste. Es clasificación del diseño, no medición municipal. El contraste [29](00_consolidacion_maestra/29_contraste_normativo_OE2.md) conecta diseño con evidencia sin certificar cumplimiento. Los vacíos de información no prueban infracciones.
+
+
+
+**Figura 5. Autoridad participativa según diseño**
+
+![Autoridad participativa según diseño](figuras/05.svg)
+
+*Fuente: elaboración propia con base en Contraste 29; capítulo 31 §7.* No mide desempeño municipal.
 
 ## 7. Resultados del OE2: capítulo consolidado
 
@@ -135,6 +200,22 @@ La medida «Arrendatarios a Propietarios» presenta una relación temática con 
 Nota. Reproducción de la distribución de la Tabla 5 del Informe Fase 4, Anexo B. Cada variable suma 34; no se suman las dos variables. La casilla Sí/No/Parcial de la sección C permanece sin marcar para estos registros.
 
 La diferencia entre municipios expresa modalidades distintas de documentación: Cúcuta privilegia agregados y atribuciones institucionales; Los Patios permite localizar demandas temáticas. Ninguno de los 34 registros acredita la cadena completa de incorporación. Por tanto, no es posible calcular una tasa válida de aceptación de propuestas.
+
+
+
+**Figura 6. Registros PDM por municipio**
+
+![Registros PDM por municipio](figuras/06.svg)
+
+*Fuente: elaboración propia con base en Capítulo 31 tabla OE2-1.* La granularidad documental difiere entre municipios.
+
+
+
+**Figura 7. Relación de registros PDM con decisión**
+
+![Relación de registros PDM con decisión](figuras/07.svg)
+
+*Fuente: elaboración propia con base en Capítulo 31 tabla OE2-1.* No se acredita cadena completa ni tasa de aceptación.
 
 ### OE2.4. Funcionamiento de los Consejos Territoriales de Planeación
 
@@ -179,6 +260,14 @@ Nota. Cierres 08, 22 y matriz 30. Las unidades no son equivalentes.
 
 En ambos municipios existe evidencia de actividad procedimental. Cúcuta ofrece mayor detalle de conceptos y contrastes sectoriales; Los Patios permite observar procesos internos, representación y barreras operativas. Esta diferencia corresponde a la naturaleza de los soportes y no permite establecer superioridad institucional.
 
+
+
+**Figura 8. Estados heredados del concepto CTP Cúcuta**
+
+![Estados heredados del concepto CTP Cúcuta](figuras/08.svg)
+
+*Fuente: elaboración propia con base en Capítulo 31 §4.2.* SC significa cotejo no concluido.
+
 ### OE2.5. Veedurías ciudadanas
 
 #### 5.1. Cúcuta
@@ -218,6 +307,30 @@ En la página 9 del Oficio 1035, según el cierre 25, la Personería informa que
 Nota. Cierres 25 y 27. Cúcuta tenía 11 filas originales en 2022. Los bloques ajustados de Los Patios son 5, 22, 21, 15 y 13, respectivamente. Se usa la fecha impresa para esta tabla, sin eliminar las discordancias. Cero indica ausencia de filas en el registro, no ausencia de organizaciones activas.
 
 Las cifras describen registros administrativos con tratamientos de depuración distintos. No constituyen un censo de organizaciones únicas ni permiten comparar tasas de actividad. La diferencia entre los cotejos PDM de ambos municipios expresa cobertura documental desigual, no mayor incidencia de Los Patios. En ninguno se acredita una cadena completa entre vigilancia ejercida, respuesta institucional y decisión gubernamental.
+
+
+
+**Figura 9. Veedurías por municipio y periodo**
+
+![Veedurías por municipio y periodo](figuras/09.svg)
+
+*Fuente: elaboración propia con base en Capítulo 31 tabla OE2-3.* Filas administrativas con depuración distinta, no organizaciones únicas.
+
+
+
+**Figura 10. Sectores de veedurías Cúcuta**
+
+![Sectores de veedurías Cúcuta](figuras/10.svg)
+
+*Fuente: elaboración propia con base en Capítulo 31 §5.1.* Salud y educación reúnen 17 registros principales.
+
+
+
+**Figura 11. Correspondencia PDM de veedurías Los Patios**
+
+![Correspondencia PDM de veedurías Los Patios](figuras/11.svg)
+
+*Fuente: elaboración propia con base en Capítulo 31 §5.2; cierre 26.* 31 correspondencias temáticas reportadas, no ejecución acreditada.
 
 ### OE2.6. Cabildos abiertos
 
@@ -331,6 +444,14 @@ Las selecciones opuestas de la entrevista ilustran la tensión entre procedimien
 
 La sesión conjunta se reconoce por confirmación del usuario, corrigiendo la afirmación anterior de ausencia de grupo focal. No se acredita número de sesiones adicional, interacción específica ni consenso. Los registros de entrevista presentan baja suficiencia narrativa; no se presume autenticidad ni se descartan como pruebas sin confirmación. La adecuación metodológica sigue pendiente de validación académica. Los originales permanecen privados. No se reabre OE2.
 
+
+
+**Figura 12. Integración de evidencia**
+
+![Integración de evidencia](figuras/12.svg)
+
+*Fuente: elaboración propia con base en OE3 triangulación; FA15.* La integración no equivale a corroboración causal.
+
 ### 8.1. Estrategia metodológica de triangulación
 
 La integración del OE3 se realizó mediante triangulación de fuentes de predominio normativo-documental y complemento testimonial exploratorio. La unidad de integración fue el factor analítico, no el número de participantes ni la suma de registros heterogéneos. Se contrastaron las condiciones jurídicas delimitadas en OE1, las actuaciones y restricciones documentadas en OE2 y los segmentos codificados de las dos respuestas escritas aprovechables. Se distinguieron convergencia temática, complementariedad, ausencia de corroboración y falta de contraste específico. La coincidencia temática no se interpretó como corroboración independiente del mismo hecho ni como demostración causal. La comparación territorial se sustentó en documentación, dado que los testimonios disponibles corresponden únicamente a Cúcuta.
@@ -383,7 +504,11 @@ Se cuantifican registros, segmentos y relaciones de triangulación como unidades
 | Grupo focal | 4 | 66,7 % |
 | Total | 6 | 100 % |
 
-![Composición del corpus](../07_objetivo_especifico_3/07_resultados/figuras/01_corpus.svg)
+**Figura 13. Composición del corpus**
+
+![Composición del corpus](figuras/13.svg)
+
+*Fuente: elaboración propia con base en CSV estadística OE3.* Seis registros, no necesariamente seis personas distintas.
 
 #### Valoración de incidencia — entrevistas
 
@@ -393,7 +518,11 @@ Se cuantifican registros, segmentos y relaciones de triangulación como unidades
 | Influencia decisoria | 1 | 50,0 % |
 | Total | 2 | 100 % |
 
-![Valoración de incidencia — entrevistas](../07_objetivo_especifico_3/07_resultados/figuras/02_entrevistas.svg)
+**Figura 14. Valoración de incidencia — entrevistas**
+
+![Valoración de incidencia — entrevistas](figuras/14.svg)
+
+*Fuente: elaboración propia con base en CSV estadística OE3.* Dos selecciones opuestas, narrativas insuficientes.
 
 #### Valoración — grupo focal
 
@@ -404,7 +533,11 @@ Se cuantifican registros, segmentos y relaciones de triangulación como unidades
 | No interpretable | 1 | 25,0 % |
 | Total | 4 | 100 % |
 
-![Valoración — grupo focal](../07_objetivo_especifico_3/07_resultados/figuras/03_grupo_focal.svg)
+**Figura 15. Valoración — grupo focal**
+
+![Valoración — grupo focal](figuras/15.svg)
+
+*Fuente: elaboración propia con base en CSV estadística OE3.* Diversidad de valoraciones, no consenso.
 
 #### Unidades de significado por macrocategoría
 
@@ -417,7 +550,11 @@ Se cuantifican registros, segmentos y relaciones de triangulación como unidades
 | Incidencia | 2 | 11,1 % |
 | Total | 18 | 100 % |
 
-![Unidades de significado por macrocategoría](../07_objetivo_especifico_3/07_resultados/figuras/04_categorias.svg)
+**Figura 16. Unidades de significado por macrocategoría**
+
+![Unidades de significado por macrocategoría](figuras/16.svg)
+
+*Fuente: elaboración propia con base en CSV estadística OE3.* Frecuencias de segmentos, no prevalencia poblacional.
 
 #### Orientación de segmentos
 
@@ -429,7 +566,11 @@ Se cuantifican registros, segmentos y relaciones de triangulación como unidades
 | Indeterminado | 5 | 27,8 % |
 | Total | 18 | 100 % |
 
-![Orientación de segmentos](../07_objetivo_especifico_3/07_resultados/figuras/05_orientacion.svg)
+**Figura 17. Orientación de segmentos**
+
+![Orientación de segmentos](figuras/17.svg)
+
+*Fuente: elaboración propia con base en CSV estadística OE3.* Orientación codificada, no peso causal.
 
 #### Relaciones de triangulación
 
@@ -441,7 +582,11 @@ Se cuantifican registros, segmentos y relaciones de triangulación como unidades
 | Sin contraste específico | 10 | 58,8 % |
 | Total | 17 | 100 % |
 
-![Relaciones de triangulación](../07_objetivo_especifico_3/07_resultados/figuras/06_triangulacion.svg)
+**Figura 18. Relaciones de triangulación**
+
+![Relaciones de triangulación](figuras/18.svg)
+
+*Fuente: elaboración propia con base en CSV estadística OE3.* Una convergencia temática, cinco complementariedades.
 
 **Interpretación:** las entrevistas registran valoraciones opuestas de baja confianza narrativa. El grupo focal presenta diversidad de valoraciones; la dimensión institucional y el fortalecimiento de gobernanza reúnen cinco segmentos cada una, seguidas de la social con cuatro. Los seis segmentos de obstáculos y cinco de facilitadores expresan condiciones percibidas; dos son valoraciones positivas y cinco tienen orientación indeterminada (incluidos retos y aspiraciones). La triangulación presenta una convergencia temática en seguimiento, cinco complementariedades y once relaciones sin corroboración específica (una no corroborada y diez sin contraste específico). Las proporciones no miden prevalencia, consenso ni importancia causal. El redondeo puede producir diferencias de una décima.
 
@@ -463,11 +608,11 @@ La fundamentación conceptual retoma los referentes del documento maestro §4: g
 
 El modelo propuesto articula cinco componentes: entradas normativas y diagnósticas; acceso e inclusión; deliberación y control social; tratamiento institucional; seguimiento y retroalimentación. La trazabilidad es transversal. La hipótesis de intervención es que mejores condiciones de acceso, coordinación y registro permiten hacer más observable el tratamiento de aportes, sin garantizar su aceptación. Cada mecanismo conserva su autoridad y autonomía. La retroalimentación permite ajustar procedimientos a partir de evidencia y no de cuotas de aprobación de propuestas.
 
-**Figura OE4-1. Modelo de gobernanza participativa verificable**
+**Figura 19. Modelo de gobernanza participativa verificable**
 
-![Modelo propuesto](../08_objetivo_especifico_4/02_resultados/figuras/modelo.svg)
+![Modelo de gobernanza participativa verificable](figuras/19.svg)
 
-*Fuente: elaboración propia a partir de los resultados consolidados de OE1–OE3. Modelo conceptual propuesto.*
+*Fuente: elaboración propia con base en OE4 capítulo definitivo.* Modelo propuesto, no política adoptada.
 
 ### 9.3. Líneas estratégicas y recomendaciones
 
@@ -536,11 +681,11 @@ Se utiliza una matriz multicriterio de cuatro dimensiones con igual peso: pertin
 | R07 | 2 | 1 | 2 | 2 | 7 | Exploratoria |
 | R08 | 3 | 3 | 2 | 3 | 11 | Alta |
 
-**Figura OE4-2. Priorización multicriterio de las recomendaciones**
+**Figura 20. Priorización multicriterio**
 
-![Priorización](../08_objetivo_especifico_4/02_resultados/figuras/priorizacion.svg)
+![Priorización multicriterio](figuras/20.svg)
 
-*Fuente: elaboración propia a partir de los resultados consolidados de OE1–OE3. Valoración analítica, no validación externa.*
+*Fuente: elaboración propia con base en Matriz priorización OE4.* Juicio analítico no validado externamente.
 
 La Constitución y Ley 152 orientan la planeación participativa; no se transforma el concepto CTP en decisión vinculante ni se crea deber general de respuesta individual. Leyes 1712 y 1755 orientan publicidad y petición bajo su régimen aplicable. Cabildos: Ley 1757 arts. 22–30 según contraste 29; revisar incertidumbres antes de adopción. Veedurías: la Ley 850 quedó fuera del corpus OE1; se exige revisión específica previa a protocolos, sin imponer reportes como condición de autonomía. No se certifica vigencia normativa ni competencia orgánica actual. Los costos bajos suponen adaptación de instrumentos existentes; medios requieren dedicación, coordinación o soporte tecnológico, sujetos a diagnóstico. No se comprometen recursos públicos.
 
@@ -554,11 +699,11 @@ La Constitución y Ley 152 orientan la planeación participativa; no se transfor
 
 La diferenciación se basa en OE2, no en extrapolar testimonios de Cúcuta a Los Patios. Meses 0–3: validar competencias, inventario y líneas base. Meses 3–6: pilotar registros y expedientes. Meses 3–9: formación y coordinación. Meses 6–12: ajustar y poner en marcha tablero; continuar publicación trimestral. Se recomienda aprovechar instancias existentes y concertar con actores autónomos.
 
-**Figura OE4-3. Hoja de ruta de implementación territorial**
+**Figura 21. Hoja de ruta territorial**
 
-![Hoja de ruta](../08_objetivo_especifico_4/02_resultados/figuras/hoja_ruta.svg)
+![Hoja de ruta territorial](figuras/21.svg)
 
-*Fuente: elaboración propia a partir de los resultados consolidados de OE1–OE3. Horizontes relativos a la eventual adopción.*
+*Fuente: elaboración propia con base en OE4 §9.5.* Horizontes desde eventual adopción.
 
 ### 9.6. Indicadores y evaluación
 
@@ -596,11 +741,7 @@ Además de productos, evaluar resultados mediante proporción de aportes con dec
 | Matriz de priorización y viabilidad | [Consultar CSV](../08_objetivo_especifico_4/01_matrices/matriz_priorizacion.csv) |
 | Fichas de ocho indicadores | [Consultar CSV](../08_objetivo_especifico_4/01_matrices/fichas_indicadores.csv) |
 
-**Lista de figuras del OE4 (numeración provisional):**
-
-- Figura OE4-1. [Modelo de gobernanza participativa verificable](../08_objetivo_especifico_4/02_resultados/figuras/modelo.svg)
-- Figura OE4-2. [Priorización multicriterio de las recomendaciones](../08_objetivo_especifico_4/02_resultados/figuras/priorizacion.svg)
-- Figura OE4-3. [Hoja de ruta de implementación territorial](../08_objetivo_especifico_4/02_resultados/figuras/hoja_ruta.svg)
+Consultar la lista general de figuras.
 
 ### 9.9. Conclusiones del OE4
 
@@ -656,4 +797,4 @@ Productos de auditoría (se integran por función y referencia, no duplicando to
 - [11_indice_maestro_anexos.md](../90_auditoria_control_documental/11_indice_maestro_anexos.md)
 - [12_protocolo_continuidad_IA.md](../90_auditoria_control_documental/12_protocolo_continuidad_IA.md)
 
-Prioridad: OE1 control de ocho elementos y referencias; OE3 confirmar evidencia y acordar tratamiento con tutor; OE4 formulado e integrado con matrices, indicadores y tres figuras; validación de adopción pendiente; integración editorial con resultados antes de limitaciones y conclusiones. No reabrir OE2 ni mover originales. Documento maestro de trabajo, sujeto a validación académica.
+Prioridad: OE1 control de ocho elementos y referencias; OE3 validar delimitación testimonial con tutor; OE4 formulado e integrado con matrices, indicadores y tres figuras; validación de adopción pendiente; integración editorial con resultados antes de limitaciones y conclusiones. No reabrir OE2 ni mover originales. Documento maestro de trabajo, sujeto a validación académica.
