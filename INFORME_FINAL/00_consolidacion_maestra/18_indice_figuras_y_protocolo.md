@@ -1,19 +1,44 @@
-# Índice de figuras y protocolo de continuidad — 2026-12-05
+# Índice maestro de figuras analíticas — 2026-12-05
 
-Estado: inventario preliminar, no validación académica definitiva.
+Por instrucción del usuario, se excluyen del índice analítico las cinco capturas F1–F5 del Anexo F de Fase 4. Se preservan los soportes originales. No se publican capturas ni datos personales.
 
-## Figuras recuperadas
-Fuente: Informe Fase 4, Anexo F, páginas 49–53 según lista de figuras. Cinco JPEG incrustados en la versión textual fueron extraídos y su integridad de formato comprobada. No se publican las imágenes en este repositorio público hasta revisar datos personales y autorización.
+Inventario recuperado de conversaciones accesibles. Numeración provisional; no equivale a figuras finales validadas. Los datos heredados de chats requieren cotejo con matrices originales antes de publicación académica.
 
-| Código | Página | Descripción | Objetivo |
-|---|---:|---|---|
-| F1 | 49 | Oficio de solicitud a Alcaldía de Cúcuta | OE2 |
-| F2 | 50 | Respuesta de Alcaldía de Cúcuta | OE2 |
-| F3 | 51 | Solicitud a Personería de Cúcuta | OE2 |
-| F4 | 52 | Respuesta de Personería de Cúcuta | OE2 |
-| F5 | 53 | Aviso de traslado por competencia de Alcaldía de Los Patios | OE2 |
+| ID | Figura | Base / datos | Estado |
+|---|---|---|---|
+| FA01 | Modelo analítico de incidencia ciudadana | Estándares jurídicos, funcionamiento, trazabilidad, resultados, triangulación | Propuesta conceptual |
+| FA02 | Cadena de trazabilidad documental | Propuesta → tratamiento → decisión → ejecución → seguimiento | Propuesta metodológica |
+| FA03 | Escala de autoridad de Fung | CTP 3, cabildo 3 reforzado, veedurías 2 provisional; Fase 4 §4.7 | Clasificación del diseño jurídico, no práctica |
+| FA04 | Distribución de registros PDM según relación con decisión final | Fase 4 tabla 5: no aplica 9, sin cotejar 7, vínculo declarado 8, coincidencia temática 10, trazabilidad 0 | Datos reportados en Fase 4 |
+| FA05 | Flujo de análisis documental OE2 | Avance y verificación en paralelo → cotejo → matriz consolidada | Diagrama recuperado conceptualmente |
+| FA06 | Distribución temporal de actas CTP Los Patios | 2020:3, 2021:5, 2022:2, 2023:0, 2024:2; 8 principales, 4 contextuales | Cotejo pendiente |
+| FA07 | Composición temporal de matriz principal CTP Los Patios | 19,17,10 registros en 2020,2021,2022; total 46 | Cotejo pendiente |
+| FA08 | Secuencia longitudinal CTP Los Patios 2020–2024 | Actas y actuaciones; integrar FA06 cuando sea pertinente | Propuesta |
+| FA09 | Evolución de composición sectorial Decreto 038 | Versiones 1.1:12, 1.2:16, oficial:16 | Cotejo pendiente |
+| FA10 | Secuencia administrativa ampliación sectorial | 038→039→043→044→A11→A12; verificar identificadores | Cotejo pendiente |
+| FA11 | Cobertura documental PAT-03, PAT-14, PAT-15 | 0/3 con trazabilidad demostrada; Fase 4 y PAT-CTP-012 | Cotejo pendiente; cero no implica inexistencia |
+| FA12 | Ruta de contraste sector salud | Demanda→diagnóstico→programa→meta→indicador→ejecución→control | Propuesta metodológica |
+| FA13 | Caracterización sectorial y temporal de veedurías | Matriz B03.09: 76 registros; salud 43,42%; desglose temporal pendiente de recuperar | Cotejo pendiente; no acredita funcionamiento |
+| FA14 | Comparación Cúcuta–Los Patios | Matrices municipales homologadas | Pendiente |
+| FA15 | Triangulación normativa, documental y testimonial | OE1–OE4; no presumir testimonios aplicados | Propuesta metodológica |
 
-Las referencias F1–F5 y Figura 1–5 corresponden al mismo conjunto. Mantener códigos provisionales hasta la diagramación final. Las imágenes respaldan gestiones documentales, no incidencia efectiva. Pendiente inventario de otras figuras y revisión visual de privacidad.
+## Especificaciones gráficas
+FA02:
+```mermaid
+flowchart LR
+ A[Propuesta] --> B[Tratamiento institucional] --> C[Decisión pública] --> D[Ejecución] --> E[Seguimiento y resultados]
+```
+Cada eslabón exige evidencia propia.
+
+FA05:
+```mermaid
+flowchart TD
+ A[Corpus documental] --> B[Avance analítico]
+ A --> C[Verificación de fuentes]
+ B --> D[Cotejo y actualización]
+ C --> D
+ D --> E[Matriz consolidada OE2]
+```
 
 ## Continuidad
-Consultar README, índices y archivos 01–17 existentes antes de redactar. Conservar fuentes originales y versiones anteriores. Registrar borradores como tales; publicar redacciones aprobadas mediante el conector, con ruta, fuente, fecha, estado y commit verificado. No publicar datos personales ni material reservado en el repositorio público. No afirmar acceso integral a chats ni guardado automático. Mantener resultados antes de limitaciones y conclusiones. No modificar delimitación temporal sin validación; conservar la adenda de Fase 3 separada del corpus de 34 registros de Fase 4. No declarar entrevistas o grupos focales ejecutados sin evidencia. Mantener separados los registros PDM y las unidades analíticas de CTP. Consultar la auditoría 03 y control 06 para pendientes.
+Consultar README, índices y archivos existentes antes de redactar. Conservar fuentes originales y versiones anteriores. Registrar borradores como tales; publicar redacciones aprobadas mediante el conector con ruta, fuente, fecha, estado y commit verificado. Actualizar figuras sin duplicar; incluir título, fuente, fecha, localizador, unidad de análisis y nota interpretativa. Distinguir coincidencia temática, vínculo declarado y trazabilidad demostrada. No publicar datos personales ni material reservado en repositorio público. No afirmar acceso integral a chats ni guardado automático. Mantener resultados antes de limitaciones y conclusiones. No modificar delimitación temporal sin validación; mantener separados registros PDM y unidades CTP. No declarar entrevistas ejecutadas sin evidencia.
