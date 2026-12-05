@@ -1,6 +1,6 @@
 # OE2 — Ampliación de individualización sectorial del concepto CTP Cúcuta 28-07-2022
 
-Complementa archivo 12 sin reemplazarlo. Fuente: concepto original, blob 77ed420431ad4571758d9ea1500350c462ca564a. Localizadores son líneas Markdown, no páginas. Se incluyen solicitudes expresas y observaciones con acción inferida; estas últimas requieren validación antes de conteo definitivo. No son propuestas radicadas independientes. Se cubren los 36 grupos restantes de la matriz 11; no se garantiza exhaustividad de unidades ni cotejo de anexos gráficos. Se omiten datos personales innecesarios.
+Complementa archivo 12 sin reemplazarlo. Fuente: concepto original, blob 77ed420431ad4571758d9ea1500350c462ca564a. Localizadores son líneas Markdown, no páginas. Se incluyen solicitudes expresas y observaciones con acción inferida; estas últimas requieren validación antes de conteo definitivo. No son propuestas radicadas independientes. Se cubren los 37 grupos restantes de la matriz 11; no se garantiza exhaustividad de unidades ni cotejo de anexos gráficos. Se omiten datos personales innecesarios.
 
 | Código | Unidad analítica candidata | Líneas fuente | Estado inicial |
 |---|---|---|---|
