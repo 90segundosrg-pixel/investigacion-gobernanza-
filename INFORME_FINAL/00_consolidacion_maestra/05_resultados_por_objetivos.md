@@ -62,6 +62,10 @@ Se observa una inconsistencia entre el identificador ACTA 029-2014 y la fecha co
 Aplicar el Instrumento 1 de Fase 4 a cada actuación pertinente, no a cada archivo: identificación, asistencia y representación cuando corresponda, trazabilidad y observaciones. Mantener separadas las variables tipo de dato y relación con decisión final. Depurar duplicados, verificar fechas y cotejar recomendaciones con respuestas y actos posteriores. Conservar los originales y generar fichas ligeras sin imágenes base64 ni datos personales innecesarios. Este avance no constituye cierre del OE2 ni modifica los 34 registros derivados de los planes ya reportados.
 
 
+### Avance de sistematización por vigencias — CTP Cúcuta
+
+El cribado estructural de seis carpetas identificó 178 archivos y 169 contenidos distintos por SHA (9 redundancias adicionales). El acta de marzo de 2021 registra dificultades de representación y solicitud de grabación por consejeros. En 2022 se identificó una secuencia entre la recomendación de estandarización de julio, la Circular 041 de agosto y la agenda de septiembre, sin vínculo causal acreditado. El oficio de febrero de 2023 declara entrega de informes del segundo semestre de 2022. Dos actas de abril de 2024 corresponden al Consejo Municipal de Participación Ciudadana, no al CTP; un informe IMRD corresponde al PDM 2024–2027. Véanse [inventario](09_inventario_CTP_cucuta.csv) y [matriz inicial](10_matriz_OE2_CTP_cucuta.md). Resultados parciales, sujetos a cotejo.
+
 ## OE3
 Dimensiones preliminares: naturaleza consultiva, trazabilidad, acceso a información y respuestas institucionales. Las 16 entrevistas y 2 grupos focales previstos no tienen ejecución acreditada en el material recuperado; no atribuir testimonios, consensos ni resultados de codificación.
 ## OE4
