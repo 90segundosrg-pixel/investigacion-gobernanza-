@@ -25,3 +25,8 @@ Siguiente bloque: recuperar matrices y capítulo preliminar de Los Patios en ram
 
 Se incorporó la [matriz de recomendaciones y contraste](11_contraste_concepto_CTP_cucuta_2022.md), con 46 agrupaciones temáticas provisionales (4 generales, 19 educación, 8 transporte, 6 microempresarios, 9 ecológico). La Circular 041 y los informes de Educación, TIC, Tránsito y Banco del Progreso permiten identificar coincidencias temáticas, no trazabilidad documentada. La fecha de reporte no prueba posterioridad de ejecución. Pendiente desagregación exhaustiva, respuestas expresas y cotejo de actos. No modifica los 34 registros PDM.
 
+
+
+### Individualización preliminar — concepto CTP Cúcuta 28-07-2022
+
+Registradas 32 unidades analíticas derivadas (14 generales, 18 sectoriales), con 3 coincidencias temáticas, 1 contraste parcial y 28 sin cotejo individual en este bloque. No se acredita incidencia causal. Se conservan las 46 agrupaciones y los 34 registros PDM originales. Consultar [matriz individualizada](12_matriz_individualizada_CTP_cucuta_2022.md), [redacción académica](13_redaccion_academica_OE2_cucuta.md) y [pendientes](14_pendientes_trazabilidad_CTP_cucuta.md). Próximo bloque: completar anexos sectoriales y contrastar informes y respuestas institucionales. Los Patios permanece cerrado para consolidación.
