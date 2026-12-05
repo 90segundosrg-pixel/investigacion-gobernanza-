@@ -1,0 +1,342 @@
+# Documento maestro de investigación
+
+## 1. Identidad, propósito y alcance
+
+**Título:** Gobernanza local y mecanismos de participación ciudadana en la formulación e implementación de políticas públicas en los municipios de Cúcuta y Los Patios, departamento de Norte de Santander (2020-2024): una mirada desde el derecho administrativo.
+
+Maestría en Gobierno, Políticas Públicas y Desarrollo Territorial. Línea 2: Estudios políticos, gobierno y relaciones internacionales. Grupo PODET — COL0193967. Fuente: base de conocimiento F-7-9-2 §1 y anteproyecto. Este documento es una consolidación académica de trabajo, no una certificación de aprobación ni el informe final completo. Conserva los resultados y enlaza los soportes sin sustituir originales.
+
+## 2. Problema, pregunta y justificación
+
+La propuesta plantea una tensión entre institucionalización formal de la participación y capacidad de incidir en decisiones públicas. El contexto fronterizo, migratorio, de conflicto y fragmentación político-electoral se presenta como justificación contextual en el diseño, no como causalidad demostrada en los municipios. La comparación examina CTP, veedurías y cabildos abiertos. Su contribución teórica se orienta a la gobernanza participativa municipal; la social, al fortalecimiento de organizaciones y líderes; la institucional, a aportar insumos para administraciones y organismos de planeación.
+
+**Pregunta:** ¿Cuáles son los factores jurídicos, institucionales y sociales que determinan la incidencia efectiva de los mecanismos de participación ciudadana en la formulación e implementación de políticas públicas en los municipios de Cúcuta y Los Patios, departamento de Norte de Santander, durante el período 2020-2024?
+
+## 3. Objetivos oficiales según propuesta F-7-9-2 §5
+
+**General:** Analizar los factores jurídicos, institucionales y sociales que determinan la incidencia efectiva de los mecanismos de participación ciudadana en la formulación e implementación de políticas públicas en los municipios de Cúcuta y Los Patios, departamento de Norte de Santander, durante el período 2020-2024.
+
+| Objetivo | Formulación | Estado |
+|---|---|---|
+| OE1 | Describir el marco jurídico y normativo que regula los mecanismos de participación ciudadana en la gestión pública municipal en Colombia, identificando los estándares de incidencia establecidos en la Constitución, la Ley 134 de 1994 y la Ley 152 de 1994. | Ejecutado en dimensión normativa-jurisprudencial; verificaciones pendientes |
+| OE2 | Evaluar el funcionamiento efectivo de los CTP, las veedurías ciudadanas y los cabildos abiertos en Cúcuta y Los Patios durante 2020-2024, contrastando el diseño normativo con la práctica institucional. | Cierre operativo con límites |
+| OE3 | Identificar los factores jurídicos, institucionales y sociales que favorecen u obstaculizan la incidencia efectiva de los mecanismos participativos en las decisiones de política pública. | Instrumentos diseñados; ejecución testimonial no acreditada |
+| OE4 | Formular recomendaciones de política pública orientadas a fortalecer la gobernanza participativa en los municipios estudiados. | Insumos preliminares; triangulación pendiente |
+
+## 4. Marco teórico y conceptual
+
+La propuesta §6 articula tres ejes. Gobernanza en red (Aguilar Villanueva, 2010), diseño institucional (Ostrom, 1990) y capital social (Putnam, 1993) permiten interpretar la coordinación entre actores y las condiciones institucionales. Fung (2006), Gaventa (2006), Cunill Grau (1991) y Velásquez y González (2003) orientan la distinción entre acceso, comunicación, autoridad y poder efectivo. El institucionalismo histórico (Losada y Casas, 2008) y el ciclo de políticas públicas (Roth Deubel, 2018) sitúan los mecanismos en procesos de decisión y trayectorias institucionales. Estas son funciones analíticas de los referentes, no resultados empíricos.
+
+La incidencia exige distinguir aporte ciudadano, tratamiento institucional, decisión y ejecución. La formalización de un mecanismo no acredita su funcionamiento; el funcionamiento no acredita automáticamente incidencia. La coincidencia temática, el vínculo declarado y la trazabilidad documentada tienen distinto valor probatorio. El derecho administrativo proporciona un referente para diferenciar obligaciones jurídicas de estándares analíticos.
+
+## 5. Metodología, instrumentos y evolución
+
+Enfoque cualitativo, descriptivo-explicativo, estudio de caso comparado. El diseño contrasta municipios próximos bajo marco jurídico común, con diferencias institucionales planteadas en la propuesta; no mide causalmente el efecto de la capacidad institucional. La unidad de análisis depende de la fuente.
+
+| Técnica | Diseño | Ejecución acreditada |
+|---|---|---|
+| 1. Análisis documental | Instrumento 1: identificación, asistencia/representación, trazabilidad y observaciones | PDM, actas, conceptos, informes y registros según cierres |
+| 2. Entrevistas | 16 previstas: cuatro funcionarios, cuatro consejeros, cuatro líderes, cuatro expertos; muestreo intencional | No acreditada |
+| 3. Grupos focales | Dos previstos, uno por municipio, 8–10 participantes | No acreditada |
+| 4. Análisis normativo | Exegético-sistemático; sujeto, conducta, plazo, evidencia y contraste | Reportado en Fases 3 y 4 |
+
+La propuesta prevé codificación mixta en Atlas.ti y triangulación de cuatro técnicas; no se afirma su ejecución integral. Consentimiento, confidencialidad y protección de datos deben mantenerse para cualquier trabajo testimonial. La numeración de técnicas se conserva según §7 de propuesta y anteproyecto; la discrepancia anotada en auditoría requiere identificar el pasaje exacto antes de corregir.
+
+### 5.1. Evolución de las fases
+
+| Fuente | Aporte único | Tratamiento vigente |
+|---|---|---|
+| F-7-9-2 y anteproyecto | Diseño, pregunta, objetivos, marco conceptual, técnicas y productos esperados | Referentes rectores; no confundir previsión con ejecución |
+| Fase 2 §§1–6 | Dos fichas generales, 34 registros PDM, contraste normativo provisional | Núcleo documental preservado |
+| Fase 3 pp.3–9 y sección 7 | Análisis normativo-jurisprudencial y adenda Acuerdo 017/2024, PDM Cúcuta 2024–2027 | Antecedente separado |
+| Fase 4 §§3–5 | Delimitación, clasificación de dos variables, matriz jurídica, recuperación institucional | Base académica |
+| Capítulo 31 | Cierres CTP, veedurías, cabildos, contraste y comparación | Referencia vigente OE2 |
+
+Fase 3 p.3 declara 34 registros iniciales, 16 adicionales y total 54. La suma explícita es 50; no se infiere que los cuatro restantes existan ni que la adenda sea de 20 registros sin revisar sus fichas. Se conserva la discordancia para control editorial, sin reabrir OE2. El núcleo de 34 permanece inalterado.
+
+### 5.2. Delimitación y reglas de evidencia
+
+Horizonte original 2020–2024. Núcleo operativo PDM 2020–2023; formulación 2020 y seguimiento complementario condicionado en 2024. Documentos 2025 y nuevo ciclo no se incorporan automáticamente. Oficios 2026 son fuentes retrospectivas. La aprobación de la delimitación y la tensión entre implementación incluida en objetivo y excluida en §7.8 requieren validación académica.
+
+El Instrumento 1 separa tipo de dato y relación con decisión. No sumar variables ni unidades heterogéneas. SC no equivale a ausencia de correspondencia; no recodificar CT, CP y B por analogía. Duplicados exactos se conservan como originales y se excluyen del conteo cuando proceda. No convertir programación en ejecución.
+
+## 6. Resultados del OE1: marco jurídico y jurisprudencial
+
+Fuente principal: Informe Fase 4 §§4.1–4.8, tabla 4 y Anexo D; antecedente Fase 3 sección 7. Se reportan 46 estándares, ocho criterios transversales, 47 fichas y 140 elementos de verificación; 132 cotejados (94,3 %). Ocho quedan por individualizar. No se trata de 46 incumplimientos ni de un porcentaje de cumplimiento municipal.
+
+### 6.1. Diseño normativo
+
+| Mecanismo | Referente | Resultado del análisis |
+|---|---|---|
+| CTP | Constitución 340/342; Ley 152/1994; Decreto Ley 28/2008 | Consulta, representación y seguimiento; concepto no vinculante |
+| Veedurías | Constitución 270; Ley 134/1994 arts.99–100 | Control social; alcance jurídico parcial por exclusión Ley 850 |
+| Cabildos | Ley 134/1994 y Ley 1757/2015 arts.22–30 | Deliberación, respuesta y compromisos; incertidumbres interpretativas |
+| Transversal | Constitución 209; CPACA art.3; Leyes 1712/2014 y 1755/2015 | Publicidad, transparencia, participación y acceso a información |
+
+El marco constitucional comprende también arts.1,2,40,103–106. La Ley 850 y la mayor parte de la Ley 1757 quedan fuera del corpus delimitado. Según Fase 4, la Ley 152 no impone respuesta individual motivada a cada recomendación CTP; su ausencia puede ser una brecha analítica sin constituir automáticamente infracción.
+
+### 6.2. Control constitucional y jurisprudencia
+
+Fase 4 §4.4 retiene C-180/1994 (inexequibilidad arts.101–103 Ley 134), C-524/2003 (consulta CTP en modificaciones), C-150/2015 (control de Ley 1757), C-323/2020 (Decreto 683) y C-208/2025 como apoyo no específico de CTP. Se reporta cotejo de 14 providencias del Consejo de Estado, 10 retenidas y cuatro excluidas por referirse a POT. La siguiente síntesis reproduce subreglas del informe, no una nueva verificación jurisprudencial.
+
+| Código | Fecha | Subregla reportada |
+|---|---|---|
+| J-01 | 19/04/2018 | Consejeros particulares con función consultiva, sin autoridad administrativa |
+| J-02 | 04/05/2001 | Entrega del proyecto para concepto; adopción por decreto si concejo no decide en plazo |
+| J-03 | 03/09/2004 | No sustituir consejeros antes del vencimiento por cambio de administración |
+| J-04 | 11/02/2021 | Tutela Neira: defecto fáctico; no decisión de fondo sobre validez del acuerdo |
+| J-05 | 16/05/2019 | Reserva estatutaria de mecanismos; composición CTP por concejos |
+| J-06 | 13/02/2014 | Particulares con función pública consultiva según tesis acogida |
+| J-10 | 26/04/2013 | Modificaciones de inversiones: equilibrio y aprobación previa escrita |
+| J-11 | 21/05/2020 | Comparar proyecto entregado al CTP y aprobado |
+| J-12 | 16/07/2015 | Solicitud de cabildo y umbral cinco por mil |
+| J-13 | 16/06/2005 | Régimen histórico Ley 134; no resuelve vigencia tras Ley 1757 |
+
+Los radicados, ponentes y estándares vinculados se conservan en tabla 4 de Fase 4. J-13 presenta discordancia de fecha con ficha de relatoría, registrada por el informe. DAFP y DNP sostienen posiciones distintas sobre función pública consultiva y efectos disciplinarios; no se unifican artificialmente.
+
+### 6.3. Autoridad y contraste
+
+Fung: CTP nivel 3; cabildo nivel 3 reforzado; veeduría nivel 2 provisional; consulta popular nivel 5 solo como contraste. Es clasificación del diseño, no medición municipal. El contraste [29](00_consolidacion_maestra/29_contraste_normativo_OE2.md) conecta diseño con evidencia sin certificar cumplimiento. Los vacíos de información no prueban infracciones.
+
+## 7. Resultados del OE2: capítulo consolidado
+
+Se incorpora el desarrollo sustantivo de [capítulo 31](00_consolidacion_maestra/31_resultados_definitivos_OE2.md), conservando cifras y tablas, sin nueva auditoría primaria. Los encabezados se subordinan editorialmente; las referencias numéricas internas corresponden al capítulo original.
+
+### OE2.3. Resultados de la formulación de los planes de desarrollo
+
+#### 3.1. Cúcuta
+
+El PDM permite observar procedimientos de consulta, cifras agregadas de participación y atribuciones institucionales que relacionan la consulta con decisiones del diseño del plan. Los 16 registros CUC-01 a CUC-16 comprenden cinco procedimientos, tres agregados y ocho atribuciones institucionales. Los ocho primeros no constituyen propuestas individuales; los restantes expresan vínculos declarados por la administración.
+
+Esta estructura documental permite identificar la forma en que la administración presenta la participación como insumo de planeación, pero no identifica necesariamente al actor que originó cada decisión ni permite descartar que una medida estuviera prevista antes de la consulta. El vínculo declarado es evidencia de una afirmación institucional, no prueba independiente de incorporación causal.
+
+#### 3.2. Los Patios
+
+El PDM describe la revisión del programa de gobierno, mesas urbanas y rurales, sistematización de aportes y remisión del proyecto al CTP (Concejo Municipal de Los Patios, 2020, pp. 36–37, según Fase 4). Los 18 registros PAT-01 a PAT-18 corresponden a demandas o problemas citados. Diez presentan coincidencias temáticas (siete coincidencias y tres parciales), siete permanecen sin cotejar y uno, PAT-10, no contiene propuesta inequívoca.
+
+La medida «Arrendatarios a Propietarios» presenta una relación temática con demandas de vivienda, pero la atribución de su origen exige cotejar el programa de gobierno previo. De igual manera, la solicitud de nuevas rutas de recolección no equivale necesariamente a una meta general de cobertura de aseo, ni el tratamiento rural de aguas residuales a una meta de alcantarillado. La ausencia de puntos de acopio mencionada en el diagnóstico no se convierte por sí misma en propuesta formal (Fase 4, §5.2).
+
+#### 3.3. Balance de los registros originales
+
+**Tabla OE2-1. Clasificación de los registros derivados del PDM**
+
+| Variable | Categoría | Cúcuta | Los Patios | Total |
+|---|---|---:|---:|---:|
+| Tipo de dato | Procedimiento | 5 | 0 | 5 |
+| | Agregado | 3 | 0 | 3 |
+| | Atribución institucional | 8 | 0 | 8 |
+| | Demanda o problema citado | 0 | 18 | 18 |
+| Relación con decisión | No aplica | 8 | 1 | 9 |
+| | Sin cotejar | 0 | 7 | 7 |
+| | Vínculo declarado | 8 | 0 | 8 |
+| | Coincidencia temática | 0 | 10 | 10 |
+| | Trazabilidad documentada | 0 | 0 | 0 |
+
+Nota. Reproducción de la distribución de la Tabla 5 del Informe Fase 4, Anexo B. Cada variable suma 34; no se suman las dos variables. La casilla Sí/No/Parcial de la sección C permanece sin marcar para estos registros.
+
+La diferencia entre municipios expresa modalidades distintas de documentación: Cúcuta privilegia agregados y atribuciones institucionales; Los Patios permite localizar demandas temáticas. Ninguno de los 34 registros acredita la cadena completa de incorporación. Por tanto, no es posible calcular una tasa válida de aceptación de propuestas.
+
+### OE2.4. Funcionamiento de los Consejos Territoriales de Planeación
+
+#### 4.1. Los Patios: conformación, deliberación y seguimiento
+
+El cierre 08 identifica doce documentos de actas y 59 páginas, con 46 registros principales (45 procedimientos y un agregado), 28 referencias contextuales y siete registros administrativos separados. Dos referencias contextuales comparten eventos principales. Los 18 registros de formulación del PDM se mantienen como corpus independiente.
+
+En 2020 se documentaron actuaciones de conformación, ampliación de representación sectorial y preparación del concepto. La composición atribuida al Decreto 034 de 2020 en el Decreto 038 de 2024 presenta convergencia retrospectiva indirecta con estas actuaciones. Esta relación no acredita por sí sola el contenido del acto original ni una modificación del PDM atribuible al Consejo.
+
+Durante 2021 aparecen actividades de seguimiento, observaciones y solicitudes de información oportuna, junto con dificultades de conectividad. El avance del 89 % consignado en el corpus corresponde a un reporte institucional y no a una medición independiente realizada por la investigación.
+
+En 2022 se identifican dos convocatorias sin quórum, una socialización informativa en julio y una presentación de agosto cuya realización efectiva no se acredita. Las solicitudes de horarios compatibles y canales adicionales muestran que la disponibilidad de información y las condiciones materiales de participación son dimensiones relevantes para el funcionamiento del mecanismo. No se localizaron actas de 2023 en el corpus procesado; ello no demuestra inactividad durante esa vigencia.
+
+El contraste de salud de PAT-03, PAT-14 y PAT-15 permite identificar gestión relacionada con los temas examinados, sin cotejo completo de la meta adoptada, recomendación específica y respuesta institucional. En conjunto, la documentación permite caracterizar el ejercicio procedimental y sus barreras, pero no establecer una cadena individual completa de incidencia.
+
+#### 4.2. Cúcuta: ejercicio consultivo y correspondencias sectoriales
+
+El inventario consolidado del CTP comprende 178 archivos y 169 huellas SHA distintas. Esta diferencia expresa duplicación de contenido en el inventario, no número de actuaciones. El acta de marzo de 2021 registra dificultades de representación; los conceptos de julio y agosto de 2022 permiten observar el ejercicio consultivo.
+
+El concepto del 28 de julio de 2022 se sistematizó en 46 grupos y 197 unidades preliminares, con estados heredados CT 3, CP 1 y SC 193. La revisión de Planeación abordó 102 unidades, de las cuales 12 quedaron como candidatas CT sin recodificación; 95 unidades quedaron fuera de esa pasada. Otros contrastes selectivos identificaron 20 correspondencias contextuales candidatas, que no se agregan como nuevas unidades verificadas.
+
+La Circular 041 del 25 de agosto de 2022 establece una plantilla común y tiempos de sustentación. Su contenido presenta correspondencia procedimental con asuntos examinados, pero no cita el concepto de julio como fundamento ni acredita que las actuaciones previstas se hayan realizado. Por ello se diferencia la existencia de una instrucción administrativa de su ejecución y de su eventual origen participativo.
+
+El expediente de salud registra un concepto favorable del 29 de agosto de 2022 sobre una propuesta de la Secretaría de Salud y un voto negativo del sector ecológico. Dos indicadores coinciden con el reporte de vigencia 2022: hospitales de segundo nivel (meta 1, avance 0,3) y adecuación de primer nivel (meta 7, avance 0,7), según la consolidación del expediente 20. No se localizó el acto modificatorio definitivo; la referencia al Acuerdo 018 de 2022 sobre vigencias futuras no permite equipararlo con dicho acto. El concepto acredita consulta sobre una propuesta institucional, no autoría del cambio por el CTP.
+
+La documentación de programación de 2023 tampoco acredita por sí sola la ejecución de las actividades previstas. El resultado permite identificar ejercicio consultivo y seguimiento, así como correspondencias de contenido y procedimiento, sin atribuir causalmente las decisiones a las recomendaciones.
+
+#### 4.3. Comparación de los CTP
+
+**Tabla OE2-2. Dimensiones observables de funcionamiento**
+
+| Dimensión | Cúcuta | Los Patios |
+|---|---|---|
+| Unidad principal | 197 unidades preliminares del concepto 2022 | 46 registros principales de actas |
+| Representación | Dificultades registradas en 2021 | Ampliación sectorial 2020; dificultades de quórum 2022 |
+| Consulta | Conceptos julio y agosto 2022 | Preparación del concepto 2020 |
+| Información | Plantilla y tiempos de Circular 041 | Solicitudes de acceso, horarios y conectividad |
+| Seguimiento | Informes sectoriales y programación | Seguimiento 2021 y socialización 2022 |
+| Incidencia | No acreditada causalmente | No acreditada causalmente |
+
+Nota. Cierres 08, 22 y matriz 30. Las unidades no son equivalentes.
+
+En ambos municipios existe evidencia de actividad procedimental. Cúcuta ofrece mayor detalle de conceptos y contrastes sectoriales; Los Patios permite observar procesos internos, representación y barreras operativas. Esta diferencia corresponde a la naturaleza de los soportes y no permite establecer superioridad institucional.
+
+### OE2.5. Veedurías ciudadanas
+
+#### 5.1. Cúcuta
+
+La matriz de caracterización contiene 62 filas originales y 61 depuradas tras excluir del conteo el duplicado exacto VC-CUC-009 de VC-CUC-007. Se mantienen ambos registros en la matriz de origen. Los 57 nombres normalizados distintos reportados en el cierre previo no equivalen a organizaciones únicas.
+
+El periodo principal comprende 33 registros depurados y 2024 aporta 28 complementarios. La Personería informó, según Fase 4 §5.5, que en 2020 no se realizaron inscripciones por la emergencia sanitaria; esta afirmación institucional no demuestra ausencia de veedurías previamente existentes.
+
+En el núcleo, salud reúne nueve registros, educación ocho, infraestructura y espacio público seis y otros sectores diez. La pertinencia preliminar identifica 18 candidatos municipales, siete de competencia por delimitar y ocho externos o institucionales sin pertinencia municipal acreditada. La identificación de un objeto de vigilancia local no acredita su relación con una meta específica.
+
+Los 61 registros de la matriz PDM conservan SC, incluidos los 33 principales. Cuatro registros complementarios de 2024 mencionan contratos o convenios de 2023 (VC-CUC-035, 042, 046 y 047); los dos últimos refieren el mismo convenio. No se acredita su vínculo específico con el PDM. Las actuaciones, respuestas e incidencia no están documentadas en la fuente de caracterización.
+
+#### 5.2. Los Patios
+
+El Oficio 1035 del 30 de noviembre de 2026, respuesta al radicado 1037, permitió sistematizar 76 filas de registro: 63 del periodo principal y 13 complementarias. Se preservaron las filas ante discordancias entre encabezados y fechas impresas, numeraciones repetidas y objetos coincidentes bajo resoluciones distintas. La matriz contiene objetos sintetizados y sectores propuestos, no transcripciones literales de todas las resoluciones.
+
+Los objetos de vigilancia comprenden infraestructura vial, salud pública, recreación y deporte, agua y saneamiento, infraestructura educativa, ambiente, riesgo, inclusión y gestión pública. La diversidad temática permite caracterizar la orientación formal del control social.
+
+El cierre 26 reporta 31 correspondencias temáticas B: 14 asociadas a indicadores o productos y 17 a programas, con 32 registros SC. Las primeras se concentran en asuntos de salud y las segundas en recreación, inclusión, ambiente y riesgo. Se incorporan como resultados reportados por el cotejo anterior, no como verificación primaria nueva; las páginas y metas del PDM escaneado no fueron revalidadas en esta consolidación. La correspondencia programática no equivale a una meta concreta ni acredita ejecución de la veeduría.
+
+En la página 9 del Oficio 1035, según el cierre 25, la Personería informa que no reposan en sus archivos copias de informes, documentos o registros institucionales de actividades de las veedurías del periodo. En la página 10 remite a la Alcaldía la solicitud sobre articulación y acompañamiento. Esta respuesta delimita la evidencia disponible en dicha entidad, sin demostrar ausencia de actividad ciudadana en otras fuentes.
+
+#### 5.3. Comparación de la formalización
+
+**Tabla OE2-3. Registros administrativos por fecha impresa o registrada**
+
+| Año | Cúcuta depurado | Los Patios filas conservadas |
+|---|---:|---:|
+| 2020 | 0 | 6 |
+| 2021 | 4 | 25 |
+| 2022 | 10 | 17 |
+| 2023 | 19 | 15 |
+| Subtotal principal | 33 | 63 |
+| 2024 complementario | 28 | 13 |
+| Total | 61 | 76 |
+
+Nota. Cierres 25 y 27. Cúcuta tenía 11 filas originales en 2022. Los bloques ajustados de Los Patios son 5, 22, 21, 15 y 13, respectivamente. Se usa la fecha impresa para esta tabla, sin eliminar las discordancias. Cero indica ausencia de filas en el registro, no ausencia de organizaciones activas.
+
+Las cifras describen registros administrativos con tratamientos de depuración distintos. No constituyen un censo de organizaciones únicas ni permiten comparar tasas de actividad. La diferencia entre los cotejos PDM de ambos municipios expresa cobertura documental desigual, no mayor incidencia de Los Patios. En ninguno se acredita una cadena completa entre vigilancia ejercida, respuesta institucional y decisión gubernamental.
+
+### OE2.6. Cabildos abiertos
+
+El cierre 28 identifica insuficiencia documental en ambos municipios. No se localizaron expedientes específicos suficientemente identificados para reconstruir solicitudes, convocatorias, sesiones, representación, propuestas, respuestas o seguimiento.
+
+| Dimensión | Cúcuta | Los Patios |
+|---|---|---|
+| Solicitud y convocatoria | No verificadas | No verificadas |
+| Celebración y periodicidad | No verificadas | No verificadas |
+| Representación y deliberación | No verificadas | No verificadas |
+| Respuesta y seguimiento | No verificados | No verificados |
+| Correspondencia PDM | No verificada | No verificada |
+| Incidencia | No acreditada | No acreditada |
+
+Nota. Cierre 28. No se asignan ceros a sesiones ni se equiparan socializaciones, reuniones CTP o veedurías con cabildos abiertos.
+
+El funcionamiento efectivo de este mecanismo no resulta evaluable con el corpus identificado. La simetría de insuficiencia documental no implica igualdad de desempeño ni ausencia de participación.
+
+### OE2.7. Contraste normativo
+
+El contraste 29 vincula los resultados con el marco delimitado del OE1. Para los CTP, la Constitución (arts. 340 y 342), la Ley 152 de 1994, la Sentencia C-524 de 2003 y el Decreto Ley 28 de 2008 orientan la valoración de representación, consulta, modificaciones y seguimiento de metas sectoriales del SGP. Los plazos especiales de 2020 se consideran según el Decreto 683 y la Sentencia C-323 de 2020, conforme al OE1.
+
+Las actuaciones observadas son compatibles con funciones consultivas y de seguimiento. No se verificó integralmente la composición legal, los plazos ni la periodicidad semestral aplicable al SGP. El carácter consultivo del concepto impide identificar automáticamente la no incorporación de una recomendación con una infracción.
+
+Para veedurías, el marco del OE1 comprende la habilitación constitucional del control social (art. 270) y el art. 100 de la Ley 134 de 1994. La exclusión de la Ley 850 de 2003 y de la mayor parte de la Ley 1757 de 2015 limita la evaluación jurídica integral. Los registros permiten caracterizar formalización, pero no verificar el conjunto de deberes, actuaciones y respuestas.
+
+Para cabildos, se conserva el criterio interpretativo del OE1 respecto de los arts. 22–30 de la Ley 1757 de 2015 y su relación con la Ley 134 de 1994. La convocatoria ante solicitud válida, deliberación, respuesta y registro requieren hechos verificables; la falta de expedientes impide valorar su cumplimiento. Se distingue la propuesta ciudadana del compromiso decisorio asumido.
+
+Las Leyes 1712 de 2014 y 1755 de 2015 orientan transversalmente la valoración de acceso a información y petición. Las dificultades de acceso y los vacíos de trazabilidad no demuestran por sí mismos infracción de plazos, opacidad o negativa ilegal.
+
+La escala de Fung (2006) se conserva exclusivamente como clasificación del diseño jurídico del OE1: CTP nivel 3, cabildo nivel 3 reforzado y veeduría nivel 2 provisional. No constituye puntuación empírica de los municipios.
+
+### OE2.8. Integración comparativa y discusión
+
+**Tabla OE2-4. Síntesis de la matriz comparativa definitiva**
+
+| Dimensión | Cúcuta | Los Patios | Interpretación |
+|---|---|---|---|
+| Formulación | 16 registros | 18 registros | Distinta granularidad; sin trazabilidad completa |
+| CTP | Consulta y seguimiento observables | Consulta y seguimiento observables | Funcionamiento procedimental documentado |
+| Veedurías | 33 registros principales depurados | 63 filas principales conservadas | Formalización, no actividad efectiva |
+| Cabildos | Evidencia insuficiente | Evidencia insuficiente | No evaluables |
+| Incidencia causal | No acreditada | No acreditada | No equivale a inexistencia |
+| Legalidad | No evaluada integralmente | No evaluada integralmente | No atribuir incumplimiento |
+
+Nota. Síntesis de las 18 dimensiones de la matriz 30; consultar el CSV y Markdown para detalle.
+
+El resultado transversal es una diferencia entre niveles de observabilidad. Los CTP ofrecen evidencia de actuaciones concretas, mientras que las veedurías se observan principalmente mediante inscripciones y objetos declarados. Los cabildos no cuentan con soportes suficientes para caracterizar su ejercicio. Esta gradación describe la evidencia, no una jerarquía de eficacia entre mecanismos.
+
+La participación formal puede coexistir con dificultades operativas y con insuficiencia de registros sobre sus resultados. En Los Patios, el quórum, la conectividad y la oportunidad de información son condiciones documentadas; en Cúcuta, la representación y la estandarización de reportes aparecen como asuntos relevantes. Estas condiciones permiten formular una lectura institucional del funcionamiento sin atribuirles efectos causales no comprobados.
+
+La trazabilidad exige distinguir aporte, tratamiento institucional, decisión y ejecución. Una coincidencia temática solo vincula contenidos; una atribución institucional expresa lo declarado por la administración; una instrucción procedimental no demuestra su ejecución. Ninguna de estas categorías sustituye la reconstrucción completa de la cadena decisoria.
+
+El contraste jurídico refuerza esta distinción: la brecha de evidencia no equivale a una brecha de legalidad. La investigación no establece superioridad municipal ni tasas de incorporación, incidencia o cumplimiento. Los resultados aportan una base documental para la triangulación posterior con el OE3 y el OE4, sin presentar entrevistas, grupos focales o triangulación como ya ejecutados.
+
+
+
+## 8. OE3: insumos documentales y estado de ejecución
+
+El documento 05 y capítulo 31 permiten identificar dimensiones preliminares: naturaleza consultiva, representación, quórum, conectividad, oportunidad de información, estandarización de reportes y trazabilidad de respuestas. Son condiciones observadas o categorías analíticas, no factores causales confirmados por testimonios.
+
+| Dimensión | Evidencia disponible | Alcance |
+|---|---|---|
+| Jurídica | OE1 y contraste 29 | Diseño y deberes; no cumplimiento integral |
+| Institucional | Actas y conceptos CTP, circular, registros | Condiciones procedimentales observables |
+| Social | Representación y barreras documentadas | Sin inferir percepciones ni consensos |
+| Testimonial | Guías previstas en diseño | Sin ejecución acreditada |
+
+No se atribuyen entrevistas, grupos focales, transcripciones, saturación ni codificación Atlas.ti. El OE3 no se declara concluido.
+
+## 9. OE4: líneas preliminares de recomendaciones
+
+El documento 05 propone sistematización de aportes, conservación de registros, publicidad y trazabilidad. Se preservan como insumos, no recomendaciones finales trianguladas. Como organización editorial propuesta, se relacionan con hallazgos: registro de aportes con la falta de cadena decisoria; conservación con cobertura desigual; publicidad con dificultades de acceso; trazabilidad con ausencia de respuestas individualizadas. Su viabilidad, actor competente e indicadores deberán desarrollarse y validarse. No se presentan como medidas adoptadas.
+
+## 10. Discusión integradora
+
+La evidencia permite distinguir tres niveles: existencia formal, funcionamiento observable e incidencia demostrada. El OE1 caracteriza autoridad y obligaciones; el OE2 observa procedimientos y formalización con cobertura desigual. Los resultados no autorizan jerarquizar municipios ni establecer causalidad. El OE3 y OE4 requieren tratamiento explícito de la ausencia de evidencia testimonial y triangulación pendiente. La pregunta general recibe una respuesta parcial, centrada en condiciones documentales y jurídicas, no una explicación causal completa.
+
+## 11. Limitaciones y decisiones de cierre
+
+- OE1: ocho elementos pendientes, búsqueda jurisprudencial no exhaustiva, exclusiones Ley 850 y mayor parte Ley 1757, incertidumbres sobre cabildos y naturaleza del concepto CTP.
+- OE2: cobertura desigual, OCR y discordancias, acto definitivo salud no localizado, actas PAT 2023 y expedientes cabildos insuficientes, actividad de veedurías no acreditada. Las 31 B PAT son heredadas, no revalidadas; extracción PDM no exhaustiva. No reabrir componentes cerrados.
+- OE3/OE4: ejecución testimonial y triangulación no acreditadas.
+- Diseño: discrepancia implementación/formulación, delimitación temporal pendiente de validación, aritmética de Fase 3 y numeración técnica por aclarar.
+- Auditoría: 321 archivos en instantánea, 32 consolidaciones clasificadas por extractos, 19 grupos SHA idénticos (46 archivos, 27 copias adicionales). 54 enlaces examinados en seis documentos, 51 rutas presentes y tres referencias externas/históricas sin verificar. No lectura exhaustiva ni control integral de referencias. Los productos posteriores no están todos en catálogo congelado.
+- Este documento integra fuentes textuales y resultados derivados; no revalida imágenes ni expedientes primarios. No se declara informe final aprobado.
+
+## 12. Conclusiones
+
+1. El marco jurídico establece funciones diferenciadas de consulta, deliberación y vigilancia. Su diseño no equivale a incidencia efectiva.
+2. Los CTP muestran funcionamiento procedimental observable en ambos municipios; las veedurías, formalización reportada; los cabildos no resultan evaluables con el corpus.
+3. Los 34 registros PDM y contrastes posteriores no acreditan una cadena causal completa. La ausencia documental no demuestra inexistencia de actividad ni incumplimiento.
+4. El OE2 queda cerrado operativamente con límites. El OE1 requiere control jurídico final; OE3 y OE4 permanecen pendientes en sus dimensiones no acreditadas.
+5. La consolidación permite continuar sin repetir la recuperación documental, preservando originales y versiones.
+
+## 13. Referencias y fuentes
+
+Documentos rectores consultados en sus versiones textuales disponibles en el proyecto ChatGPT: base F-7-9-2 §§1–13; anteproyecto §§3–7; Informe parcial Fase 2 corregido §§1–6 y anexos; Informe parcial Fase 3 pp.3–9, sección 7 y anexos; Informe Fase 4 §§1–6, referencias y anexos. No se presume que estén versionados en GitHub. Referencias teóricas, jurídicas y jurisprudenciales completas se conservan en sus bibliografías originales; normalización APA pendiente. No inventar datos bibliográficos.
+
+Fuentes consolidadas: [capítulo 31](00_consolidacion_maestra/31_resultados_definitivos_OE2.md), [matriz 30](00_consolidacion_maestra/30_matriz_comparativa_definitiva_OE2.md), [contraste 29](00_consolidacion_maestra/29_contraste_normativo_OE2.md), [resultados preliminares 05](00_consolidacion_maestra/05_resultados_por_objetivos.md). El capítulo 31 contiene enlaces a cierres 08,22,23,25–30 y matrices municipales. Personería Los Patios, Oficio 1035, 30/11/2026, radicado 1037, según cierre 25.
+
+## 14. Anexos y continuidad documental
+
+Conservar A–F de Fase 4; G–L candidatos según índice 11, sin asignación definitiva ni paginación. El capítulo 31 es resultado, no anexo.
+
+Índices: [README](../README.md), [contexto maestro](../00_indice_documental/00_contexto_maestro_investigacion.md), [catálogo general](../00_indice_documental/catalogo_general.csv), [inventario congelado](../00_indice_documental/catalogo_inventario_estructural.csv), [mapa documental](../00_indice_documental/mapa_documentos.md).
+
+Productos de auditoría (se integran por función y referencia, no duplicando todas sus filas):
+- [01_auditoria_documental.md](../90_auditoria_control_documental/01_auditoria_documental.md)
+- [02_matriz_duplicidades.csv](../90_auditoria_control_documental/02_matriz_duplicidades.csv)
+- [03_matriz_inconsistencias.csv](../90_auditoria_control_documental/03_matriz_inconsistencias.csv)
+- [04_control_versiones.csv](../90_auditoria_control_documental/04_control_versiones.csv)
+- [05_registro_decisiones_depuracion.md](../90_auditoria_control_documental/05_registro_decisiones_depuracion.md)
+- [06_mapa_equivalencias_rutas.csv](../90_auditoria_control_documental/06_mapa_equivalencias_rutas.csv)
+- [07_estado_real_investigacion.md](../90_auditoria_control_documental/07_estado_real_investigacion.md)
+- [08_matriz_trazabilidad_maestra.csv](../90_auditoria_control_documental/08_matriz_trazabilidad_maestra.csv)
+- [09_control_calidad_final.md](../90_auditoria_control_documental/09_control_calidad_final.md)
+- [10_plan_trabajo_pendiente.md](../90_auditoria_control_documental/10_plan_trabajo_pendiente.md)
+- [11_indice_maestro_anexos.md](../90_auditoria_control_documental/11_indice_maestro_anexos.md)
+- [12_protocolo_continuidad_IA.md](../90_auditoria_control_documental/12_protocolo_continuidad_IA.md)
+
+Prioridad: OE1 control de ocho elementos y referencias; OE3 confirmar evidencia y acordar tratamiento con tutor; OE4 matriz de recomendaciones y triangulación disponible; integración editorial con resultados antes de limitaciones y conclusiones. No reabrir OE2 ni mover originales. Documento maestro de trabajo, sujeto a validación académica.
