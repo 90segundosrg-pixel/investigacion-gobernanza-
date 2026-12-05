@@ -13,10 +13,10 @@ Personería Municipal de Los Patios, Oficio 1035 del 30 de noviembre de 2026, re
 |2021|22|25|
 |2022|21|17|
 |2023|15|15|
-|2024|12|12|
-|Total|75|75|
+|2024|13|13|
+|Total|76|76|
 
-63 filas del periodo principal 2020–2023 y 12 de 2024 (complementario). Son filas, no organizaciones únicas ni veedurías activas. Conteo por página: 2, 7, 11, 8, 9, 6, 5, 15, 12, 0. Pág. 4: resolución 003 en bloque 2021 con fecha 2020. Págs. 5–6: cuatro filas del bloque 2022 con fecha 2021. Pág. 5: resolución 009 repetida con objetos distintos. Págs. 5–7: objetos coincidentes bajo resoluciones distintas. Pág. 8: resoluciones 014 y 015 con objeto, fecha y duración coincidentes. Pág. 9: encabezado 2023 con fechas 2024. Conservar filas y ambas variables temporales; no deduplicar sin resolución original.
+63 filas del periodo principal 2020–2023 y 13 de 2024 (complementario). Son filas, no organizaciones únicas ni veedurías activas. Conteo por página: 2, 7, 11, 8, 9, 6, 5, 15, 13, 0. Pág. 4: resolución 003 en bloque 2021 con fecha 2020. Págs. 5–6: cuatro filas del bloque 2022 con fecha 2021. Pág. 5: resolución 009 repetida con objetos distintos. Págs. 5–7: objetos coincidentes bajo resoluciones distintas. Pág. 8: resoluciones 014 y 015 con objeto, fecha y duración coincidentes. Pág. 9: encabezado 2023 con fechas 2024. Conservar filas y ambas variables temporales; no deduplicar sin resolución original.
 
 ## Resultados
 Objetos de vigilancia: infraestructura vial, salud pública, deporte y recreación, agua y saneamiento, infraestructura educativa, ambiente y riesgo, inclusión social y gestión pública. Clasificación temática preliminar, sin correspondencia individual demostrada con metas PDM. La inscripción, objeto y duración prevista están documentados; no acreditan actividad efectiva. En página 9 la Personería informa que no reposan en sus archivos copias de informes, documentos o registros institucionales de actividades de veedurías del periodo. En página 10 remite a la Alcaldía la solicitud sobre articulación y acompañamiento. No se demuestra incidencia ni se concluye inexistencia de actividad.
@@ -27,8 +27,11 @@ Según consolidaciones previas del repositorio: 18 registros de formulación PDM
 ## Conclusión para el informe
 La existencia formal de mecanismos de participación no constituye por sí sola evidencia de funcionamiento efectivo ni incidencia. Los Patios presenta actuaciones participativas documentadas y formalización del control social, junto con limitaciones de disponibilidad y trazabilidad de registros institucionales. El contraste con Cúcuta debe conservar estas distinciones y evitar rankings basados en unidades heterogéneas.
 
+## Matriz individual
+[Matriz de 76 filas](../../05_veedurias_los_patios/matriz_individual_veedurias_2020_2024.csv). Extracción visual con objetos sintetizados, sectores propuestos y relación PDM sin cotejar. Corrige el conteo inicial de 75 a 76: página 9 contiene 13 filas.
+
 ## Estado y pendientes
-Cierre de recuperación documental delimitado por decisión del usuario. No reabrir CTP ni ampliar corpus salvo corrección indispensable. Pendientes de sistematización: matriz individual de 75 filas, correspondencia con metas PDM, integración comparativa y contraste normativo. Cabildos: cierre con limitación. Este documento no sustituye matrices anteriores ni certifica cierre analítico completo.
+Cierre de recuperación documental delimitado por decisión del usuario. No reabrir CTP ni ampliar corpus salvo corrección indispensable. Pendientes de sistematización: correspondencia con metas PDM, integración comparativa y contraste normativo. Cabildos: cierre con limitación. Este documento no sustituye matrices anteriores ni certifica cierre analítico completo.
 
 ## Referencia
 Personería Municipal de Los Patios. (2026, 30 de noviembre). *Respuesta a solicitud de información – listado de veedurías ciudadanas – Radicado 1037* (Oficio n.º 1035).
