@@ -1,0 +1,7 @@
+# Metodología consolidada — borrador
+Enfoque cualitativo descriptivo-explicativo, estudio de caso comparado de Cúcuta y Los Patios. Examinar relaciones entre diseño jurídico, funcionamiento institucional e incidencia ciudadana, sin inferir causalidad de coincidencias. Aplicar categorías equivalentes, considerando asimetrías documentales.
+Técnicas: análisis documental (Instrumento 1, OE2); entrevistas semiestructuradas (OE3); grupos focales (OE3); análisis normativo-jurídico exegético-sistemático (OE1); síntesis y triangulación (OE4). Numeración pendiente de cotejo definitivo.
+Corpus: normas, jurisprudencia, PDM, actas CTP, conceptos, actos administrativos, informes de gestión, documentos de veedurías, actas de cabildos, solicitudes y respuestas.
+Procedimiento propuesto: identificación, control de calidad, extracción, codificación, contraste jurídico, contraste institucional, comparación y triangulación cuando haya fuentes suficientes.
+Categorías operativas propuestas: funcionamiento procedimental, incidencia, capacidad institucional, transparencia, control social, gobernanza participativa y factores facilitadores/obstaculizadores. Armonizar con matriz aprobada.
+Cadena de trazabilidad: propuesta identificable → tratamiento y respuesta → decisión pública → ejecución → seguimiento. La evidencia de una etapa no acredita las restantes. Distinguir coincidencia temática, atribución declarada y trazabilidad documentada. No equiparar falta de evidencia con inexistencia de incidencia.
