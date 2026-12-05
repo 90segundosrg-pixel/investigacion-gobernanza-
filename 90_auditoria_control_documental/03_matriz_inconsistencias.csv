@@ -1,0 +1,6 @@
+id,fuente_a,fuente_b,hallazgo,decision
+I01,README.md,arbol main,Rutas previstas no coinciden con rutas actuales,Actualizar navegación sin mover originales
+I02,Propuesta F-7-9-2,Anteproyecto,Numeración técnica jurídica 4 frente a 3,Verificar versión aprobada
+I03,Propuesta pregunta y objetivo,Propuesta sección 7.8,Implementación incluida en objetivo y excluida en límites,Consultar dirección
+I04,Propuesta 2020-2024,Informe Fase 2 sección 3.3,Núcleo PDM 2020-2023 y ventana complementaria,Conservar distinción y verificar aprobación
+I05,06_control_de_avances.md,31_resultados_definitivos_OE2.md,Estados históricos de OE2 frente a cierre operativo,Priorizar capítulo 31 sin borrar historial
