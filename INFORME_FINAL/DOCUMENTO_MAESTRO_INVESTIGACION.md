@@ -20,7 +20,7 @@ La propuesta plantea una tensión entre institucionalización formal de la parti
 |---|---|---|
 | OE1 | Describir el marco jurídico y normativo que regula los mecanismos de participación ciudadana en la gestión pública municipal en Colombia, identificando los estándares de incidencia establecidos en la Constitución, la Ley 134 de 1994 y la Ley 152 de 1994. | Ejecutado en dimensión normativa-jurisprudencial; verificaciones pendientes |
 | OE2 | Evaluar el funcionamiento efectivo de los CTP, las veedurías ciudadanas y los cabildos abiertos en Cúcuta y Los Patios durante 2020-2024, contrastando el diseño normativo con la práctica institucional. | Cierre operativo con límites |
-| OE3 | Identificar los factores jurídicos, institucionales y sociales que favorecen u obstaculizan la incidencia efectiva de los mecanismos participativos en las decisiones de política pública. | Instrumentos diseñados; ejecución testimonial no acreditada |
+| OE3 | Identificar los factores jurídicos, institucionales y sociales que favorecen u obstaculizan la incidencia efectiva de los mecanismos participativos en las decisiones de política pública. | Cierre operativo con dos respuestas escritas; adecuación pendiente de validación |
 | OE4 | Formular recomendaciones de política pública orientadas a fortalecer la gobernanza participativa en los municipios estudiados. | Insumos preliminares; triangulación pendiente |
 
 ## 4. Marco teórico y conceptual
@@ -275,18 +275,11 @@ El contraste jurídico refuerza esta distinción: la brecha de evidencia no equi
 
 
 
-## 8. OE3: insumos documentales y estado de ejecución
+## 8. OE3: resultados y cierre operativo
 
-El documento 05 y capítulo 31 permiten identificar dimensiones preliminares: naturaleza consultiva, representación, quórum, conectividad, oportunidad de información, estandarización de reportes y trazabilidad de respuestas. Son condiciones observadas o categorías analíticas, no factores causales confirmados por testimonios.
+El OE3 se desarrolló con predominio normativo-documental y complemento testimonial exploratorio. De seis registros escritos recibidos, dos de Cúcuta se incorporaron y cuatro se excluyeron por insuficiencia semántica. Se sistematizaron 18 segmentos, 19 códigos y 17 factores candidatos. La comparación municipal es documental; no hay testimonios utilizables de Los Patios. No se acredita ejecución íntegra de las entrevistas semiestructuradas, grupos focales, Atlas.ti ni saturación. Adecuación pendiente de validación académica.
 
-| Dimensión | Evidencia disponible | Alcance |
-|---|---|---|
-| Jurídica | OE1 y contraste 29 | Diseño y deberes; no cumplimiento integral |
-| Institucional | Actas y conceptos CTP, circular, registros | Condiciones procedimentales observables |
-| Social | Representación y barreras documentadas | Sin inferir percepciones ni consensos |
-| Testimonial | Guías previstas en diseño | Sin ejecución acreditada |
-
-No se atribuyen entrevistas, grupos focales, transcripciones, saturación ni codificación Atlas.ti. El OE3 no se declara concluido.
+[Capítulo definitivo OE3](../07_objetivo_especifico_3/07_resultados/resultados_definitivos_OE3.md) y [productos de soporte](../07_objetivo_especifico_3/README.md). El capítulo prevalece sobre las descripciones históricas de OE3 pendiente que permanezcan en otras secciones. OE2 no reabierto.
 
 ## 9. OE4: líneas preliminares de recomendaciones
 
