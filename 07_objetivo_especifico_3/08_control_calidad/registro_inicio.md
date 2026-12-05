@@ -1,0 +1,3 @@
+# Control de inicio OE3
+
+Disponibilidad parcial declarada por usuario; cantidad no establecida. Cero testimonios recibidos y procesados en este lote, no significa cero entrevistas realizadas. Instrumentos originales y consentimientos por recuperar. Libro de códigos de nueve categorías y nueve factores candidatos son propuestas operativas, no resultados ni sustitución de categorías originales. Matrices de registro, segmentos y triangulación vacías intencionalmente. No publicar datos identificables. No se modifican cierres OE1/OE2 ni informe maestro. Próximo paso: primer lote de testimonios y guías originales.
