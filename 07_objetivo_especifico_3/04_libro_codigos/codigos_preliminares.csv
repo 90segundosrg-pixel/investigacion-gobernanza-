@@ -1,10 +1,20 @@
-codigo,dimension,categoria,definicion_operativa,inclusion,exclusion,estado
-J01,Juridica,Autoridad consultiva,Alcance de influencia formal,Relato sobre fuerza del concepto,Simple asistencia,Propuesto
-J02,Juridica,Exigibilidad,Deberes y posibilidades de exigir respuesta,Relato sobre obligaciones o recursos,Insatisfaccion sin referencia a deber,Propuesto
-I01,Institucional,Quorum,Condiciones para sesionar,Asistencia insuficiente o suficiente,Representatividad sin quorum,Propuesto
-I02,Institucional,Informacion,Oportunidad y acceso a documentos,Entrega o barrera de acceso,Opinion sin hecho referido,Propuesto
-I03,Institucional,Seguimiento,Trazabilidad de aportes y respuestas,Registro o seguimiento de propuesta,Inscripcion formal sola,Propuesto
-I04,Institucional,Capacidad operativa,Recursos y soporte organizativo,Disponibilidad de medios o personal,Capacidad ciudadana individual,Propuesto
-S01,Social,Representacion,Inclusividad y representatividad,Relato sobre sectores o voces,Quorum exclusivamente,Propuesto
-S02,Social,Accesibilidad,Barreras de participacion,Conectividad o disponibilidad temporal,Entrega institucional de documentos exclusivamente,Propuesto
-S03,Social,Capacidades ciudadanas,Conocimientos y organizacion para participar,Relato sobre formacion o liderazgo,Inferencia sin testimonio,Propuesto
+"codigo","dimension","categoria","definicion","inclusion","exclusion","origen"
+"J01","Jurídica","Autoridad consultiva","Alcance de la influencia formal","Fuerza del concepto","Asistencia sola","Deductivo"
+"J02","Jurídica","Exigibilidad","Deberes y vías de respuesta","Referencia a obligación","Insatisfacción genérica","Deductivo"
+"I01","Institucional","Quórum","Condiciones para sesionar","Asistencia suficiente o insuficiente","Representación sola","Deductivo"
+"I02","Institucional","Información","Acceso y oportunidad de documentos","Entrega o barrera","Conocimiento normativo individual","Deductivo"
+"I03","Institucional","Seguimiento","Registro y seguimiento de aportes","Compromisos y respuestas","Inscripción sola","Deductivo"
+"I04","Institucional","Capacidad operativa","Medios y soporte organizativo","Recursos no presupuestales","Presupuesto específico","Deductivo"
+"S01","Social","Representación","Inclusión de sectores y voces","Representatividad","Quórum solo","Deductivo"
+"S02","Social","Accesibilidad","Barreras materiales y alcance comunitario","Conectividad horarios cobertura","Acceso documental solo","Deductivo"
+"S03","Social","Capacidades ciudadanas","Conocimiento y organización para participar","Organización comunitaria","Conocimiento jurídico específico","Deductivo"
+"S04","Social","Persistencia","Continuidad de solicitudes","Constancia","Solicitud aislada","Emergente"
+"I05","Institucional","Acompañamiento","Apoyo de instituciones a actores","Acompañamiento explícito","Coordinación entre entidades sola","Emergente"
+"I06","Institucional","Articulación","Coordinación entre entidades","Articulación o su carencia","Diálogo ciudadano solo","Emergente"
+"I07","Institucional","Voluntad institucional","Disposición institucional percibida","Voluntad explícita","Inferir intención de vacío documental","Emergente"
+"I08","Institucional","Presupuesto","Disponibilidad financiera percibida","Limitaciones presupuestales","Otros recursos","Emergente"
+"I09","Institucional-social","Diálogo","Interlocución entre actores","Falta de diálogo","Coordinación exclusivamente administrativa","Emergente"
+"J03","Jurídica-social","Apropiación normativa","Conocimiento de reglas por actores","Desconocimiento normativo","Vacío legal demostrado","Emergente"
+"S05","Social","Calidad de propuesta","Claridad y concisión percibidas","Propuesta clara o concisa","Aceptación comprobada","Emergente"
+"X01","Transversal","Brecha percibida","Distancia entre norma y práctica","No materialización reportada","Incumplimiento demostrado","Emergente"
+"X02","Transversal","Valoración general","Apreciación global","Buena u oportunidad","Factor causal","Emergente"
