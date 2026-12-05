@@ -1,0 +1,6 @@
+# Registro académico de consolidación — 2026-12-05
+Resumen de trabajo, no transcripción literal. Sin datos personales. Estado: preliminar, no informe validado.
+Solicitud: consolidar fuentes, informes anteriores, GitHub y hallazgos de conversaciones; inventariar evidencia, contradicciones, metodología y resultados por objetivos con APA 7, sin presentar pendientes como ejecutados.
+Decisión de trabajo: Fase 4 como base, conservar desarrollos previos y separar adendas. Investigación sobre gobernanza local y participación ciudadana en Cúcuta y Los Patios (2020–2024), desde el derecho administrativo.
+Se confirmó acceso al repositorio y se recuperó B01.5.2. El README de INFORME_FINAL registra 283 archivos, 19 grupos de duplicados exactos y 27 redundantes adicionales; 253 archivos en CTP Cúcuta. Inventario estructural, no lectura integral.
+Los archivos de esta carpeta preservan el contenido académico de la conversación; las cifras y localizadores de informes previos requieren cotejo con originales. No publicar material académico reservado ni información personal.
