@@ -76,3 +76,7 @@ Dimensiones preliminares: naturaleza consultiva, trazabilidad, acceso a informac
 Líneas preliminares: sistematización de propuestas, conservación de registros, publicidad y trazabilidad entre recomendaciones y decisiones. Sujetas a contraste y triangulación; no objetivo concluido.
 ## Discusión
 La coincidencia temática entre demanda y actividad ejecutada no demuestra que aquella originó la decisión. Comparar fuentes equivalentes y documentar vacíos antes de formular conclusiones definitivas.
+
+### Individualización preliminar — concepto CTP Cúcuta 28-07-2022
+
+Registradas 32 unidades analíticas derivadas (14 generales, 18 sectoriales), con 3 coincidencias temáticas, 1 contraste parcial y 28 sin cotejo individual en este bloque. No se acredita incidencia causal. Se conservan las 46 agrupaciones y los 34 registros PDM originales. Consultar [matriz individualizada](12_matriz_individualizada_CTP_cucuta_2022.md), [redacción académica](13_redaccion_academica_OE2_cucuta.md) y [pendientes](14_pendientes_trazabilidad_CTP_cucuta.md). Próximo bloque: completar anexos sectoriales y contrastar informes y respuestas institucionales. Los Patios permanece cerrado para consolidación.
