@@ -1,0 +1,37 @@
+# 29. Contraste normativo del OE2 — Cúcuta y Los Patios
+
+## 1. Alcance y método
+Base normativa: Informe Fase 4, §§4.1–4.8, tabla 3 y referencia al Anexo D. Base empírica: cierres [08 Los Patios](08_cierre_documental_OE2_los_patios.md), [22 Cúcuta](22_cierre_operativo_OE2_cucuta.md), [26 veedurías Los Patios](26_cotejo_pdm_veedurias_los_patios.md), [27 veedurías Cúcuta](27_cierre_veedurias_cucuta.md), [28 cabildos](28_cierre_cabildos_abiertos_OE2.md). Ciclo 2020–2023; 2024 complementario condicionado. Se contrasta diseño jurídico, actuación observable, respuesta y trazabilidad, sin confundir estándar analítico con obligación jurídica. No se recodifican matrices originales. Este es un contraste por dimensiones, no una auditoría individual de los 46 estándares del OE1.
+
+## 2. Resultados del contraste
+| Dimensión y fundamento según OE1 | Cúcuta | Los Patios | Valoración |
+|---|---|---|---|
+| CTP: representación sectorial, Constitución 340/342 y Ley 152/1994 | Ejercicio consultivo documentado; composición completa no cotejada aquí | Actuaciones de conformación y ampliación sectorial; convergencia retrospectiva indirecta con decreto 038/2024 | Evidencia parcial; no certifica composición legal completa |
+| CTP: discusión y concepto, Ley 152; plazos especiales Decreto 683/2020, C-323/2020 | 16 registros de formulación; concepto julio 2022 | 18 registros de formulación; preparación del concepto 2020 | Función consultiva observable; plazos y trámite completo no verificados |
+| CTP: modificaciones, C-524/2003 | Concepto favorable salud 29/08/2022 sobre propuesta de Salud; acto definitivo no localizado | No se acredita cadena completa de modificación | Consulta observable en Cúcuta; no prueba adopción ni autoría del cambio |
+| CTP: seguimiento semestral metas sectoriales SGP, Decreto Ley 28/2008 | Seguimiento y reportes sectoriales | Seguimiento 2021–2022, dificultades de quórum y acceso | No se verificó universo SGP ni periodicidad semestral completa; no declarar cumplimiento/incumplimiento |
+| CTP: efecto consultivo no vinculante, Ley 152 | 197 unidades preliminares (CT 3, CP 1, SC 193); candidatos adicionales sin recodificar; dos indicadores de salud coincidentes con reporte | 46 registros principales de actas (45 procedimientos, un agregado); coincidencias temáticas, sin cadena causal | No equiparar unidades; falta de respuesta motivada individual no constituye por sí misma infracción |
+| Veedurías: habilitación, Constitución 270 y Ley 134 art. 100 | 33 registros principales depurados, 28 complementarios; 18 candidatos municipales en núcleo | 63 registros principales, 13 complementarios; 31 correspondencias temáticas (14 indicadores/productos, 17 programas), 32 SC | Formalización reportada; no acredita ejercicio efectivo ni incidencia; Ley 850 fuera del corpus OE1 |
+| Cabildo: solicitud válida y celebración, Ley 1757 arts. 22–24 | No verificadas | No verificadas | No evaluable; sin solicitud acreditada no se determina activación del deber |
+| Cabildo: difusión, asistencia del alcalde y deliberación, arts. 22, 25–26 | No verificadas | No verificadas | No evaluable |
+| Cabildo: respuesta razonada y compromisos decisorios, art. 28; registro art. 30 | No verificados | No verificados | No evaluable; distinguir compromiso asumido de propuesta ciudadana |
+| Petición e información: Leyes 1755/2015 y 1712/2014 | Vacíos de trazabilidad en corpus | Solicitudes de información en CTP; Oficio 1035 sin informes de actuación de veedurías | No se cotejaron solicitudes, fechas, respuestas y excepciones individualmente; no atribuir opacidad ni infracción |
+
+## 3. Interpretación por mecanismo
+### CTP
+La evidencia de ambos municipios es compatible con el ejercicio de funciones consultivas y de seguimiento. En Los Patios se documentan barreras de conectividad, horarios, acceso oportuno y dos convocatorias sin quórum en 2022; son dificultades operativas, no prueba automática de infracción. En Cúcuta la Circular 041 de 2022 muestra una correspondencia procedimental sin nexo causal acreditado con el concepto de julio. En salud, dos indicadores coinciden con el reporte, pero el acto modificatorio definitivo no fue localizado. El concepto no es vinculante y el corpus OE1 no establece deber de respuesta motivada individual al concepto. No incorporar una recomendación no equivale por sí solo a incumplir la ley. Tampoco se puede certificar el cumplimiento completo de plazos, representación o seguimiento SGP.
+
+### Veedurías
+La formalización administrativa y los objetos de vigilancia permiten caracterizar la orientación del control social, no su ejercicio efectivo. En Cúcuta los 61 registros depurados permanecen SC en la matriz PDM; 33 pertenecen al núcleo. En Los Patios las coincidencias temáticas no prueban actuaciones, respuestas o resultados. La diferencia en cobertura de cotejo impide comparar tasas de incidencia o desempeño. El OE1 excluyó la Ley 850/2003 y la mayor parte de la Ley 1757/2015; el art. 100 de Ley 134 no basta para evaluar integralmente deberes de información y respuesta. Se conserva esta limitación, incluida la diferencia de alcance de recursos públicos descrita en §4.3.
+
+### Cabildos
+Se conserva la regla interpretativa adoptada por OE1: aplicar Ley 1757/2015 arts. 22–30 ante incompatibilidad con Ley 134/1994 y conservar disposiciones no tratadas por la posterior, sin presentar esta regla como solución jurisprudencial definitiva. Persiste incertidumbre sobre las dos sesiones ordinarias y alcance de compromisos decisorios. El deber de celebración tras solicitud válida, difusión, asistencia y respuesta, registro y compromisos asumidos requiere hechos verificables. No hay expedientes suficientes en los cierres de ambos municipios. No inferir inexistencia, incumplimiento ni igualdad de desempeño.
+
+## 4. Lectura transversal
+Constitución arts. 1, 2, 40, 103, 209, 270, 340 y 342 y principios de participación/transparencia del CPACA orientan el análisis según OE1. Ley 1755: respuesta de fondo, plazos generales 15 días, información/documentos 10, consultas 30, según Fase 4; su evaluación requiere expediente concreto y régimen temporal aplicable. Ley 1712: condición transversal de trazabilidad. No convertir vacíos del corpus en prueba de opacidad. En la escala de Fung (2006), CTP nivel 3, cabildo nivel 3 reforzado, veedurías nivel 2 provisional. Son niveles del diseño jurídico, no puntuaciones empíricas municipales.
+
+## 5. Limitaciones
+Se utiliza el marco jurídico ya delimitado, sin nueva búsqueda normativa o jurisprudencial ni auditoría de fuentes primarias. El Informe Fase 4 reporta 132 de 140 elementos jurídicos cotejados y conserva una nota pendiente de identificar los ocho restantes; no se subsana aquí. No se asignan códigos individuales del Anexo D sin cotejo específico. Se mantienen las limitaciones de extracción del PDM escaneado, cobertura desigual, unidades heterogéneas y ausencia de expedientes de actuación. No se atribuyen incumplimientos ni se certifica cumplimiento integral.
+
+## 6. Conclusión
+El contraste evidencia funcionamiento procedimental observable de los CTP, formalización reportada de veedurías y funcionamiento de cabildos no evaluable con el corpus. La trazabilidad disponible no permite atribuir causalmente decisiones gubernamentales a los mecanismos estudiados. La brecha de evidencia limita la evaluación de incidencia y no constituye por sí misma brecha de legalidad. Cierre operativo del contraste normativo por dimensiones; insumo para matriz comparativa y redacción final del OE2.
