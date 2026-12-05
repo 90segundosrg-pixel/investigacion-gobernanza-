@@ -638,7 +638,7 @@ Fuentes consolidadas: [capítulo 31](00_consolidacion_maestra/31_resultados_defi
 
 ## 14. Anexos y continuidad documental
 
-Conservar A–F de Fase 4; G–L candidatos según índice 11, sin asignación definitiva ni paginación. El capítulo 31 es resultado, no anexo.
+Se consolida la secuencia A–O conforme al [índice maestro actualizado](../90_auditoria_control_documental/11_indice_maestro_anexos.md). A–F preservan los títulos originales de Fase 4; A, B, C, E y F fueron recuperados en paquete local pendiente de carga al repositorio; D conserva la reconstrucción parcial ya versionada. G–L reúnen matrices y soportes OE2; M–N categorización, estadística y triangulación OE3; O recomendaciones, priorización e indicadores OE4. Las cinco capturas F1–F5 se mantienen como soportes documentales. Las figuras analíticas y capítulos de resultados permanecen en el cuerpo del informe. Paginación y revisión de privacidad pendientes.
 
 Índices: [README](../README.md), [contexto maestro](../00_indice_documental/00_contexto_maestro_investigacion.md), [catálogo general](../00_indice_documental/catalogo_general.csv), [inventario congelado](../00_indice_documental/catalogo_inventario_estructural.csv), [mapa documental](../00_indice_documental/mapa_documentos.md).
 
