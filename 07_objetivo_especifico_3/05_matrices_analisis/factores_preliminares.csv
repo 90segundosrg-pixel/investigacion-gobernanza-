@@ -1,0 +1,10 @@
+id,codigo,insumo,fuente,alcance,estado_testimonial
+F01,J01,Naturaleza consultiva CTP,Documento maestro 6 y contraste 29,Diseño juridico no efecto causal,Pendiente
+F02,J02,Obligaciones diferenciadas de respuesta,Documento maestro 6 y Anexo D parcial,No certifica incumplimiento,Pendiente
+F03,I01,Quorum y convocatorias PAT,Capitulo 31 seccion 4.1,Condicion documentada segun cierre,Pendiente
+F04,I02,Acceso y oportunidad de informacion,Capitulo 31 seccion 4,Insumo documental,Pendiente
+F05,I03,Trazabilidad limitada,Capitulo 31 secciones 3 a 8,Ausencia documental no ausencia de incidencia,Pendiente
+F06,I04,Estandarizacion de reportes CUC,Capitulo 31 seccion 4.2,Condicion procedimental,Pendiente
+F07,S01,Representacion sectorial,Capitulo 31 seccion 4,Insumo documental,Pendiente
+F08,S02,Conectividad y horarios PAT,Capitulo 31 seccion 4.1,Insumo documental,Pendiente
+F09,S03,Capacidades ciudadanas,Propuesta analitica OE3,Sin evidencia especifica en este lote,Pendiente
